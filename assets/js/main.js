@@ -341,12 +341,12 @@ ${message}
 
 Thank you.`;
 
-      const waUrl = `https://wa.me/919773546426?text=${encodeURIComponent(waMessage)}`;
+      const waUrl = `https://wa.me/918764044003?text=${encodeURIComponent(waMessage)}`;
 
       // Reset form fields
       contactForm.reset();
 
-      // Send directly on WhatsApp 9773546426
+      // Send directly on WhatsApp 8764044003
       window.open(waUrl, '_blank');
     });
   }

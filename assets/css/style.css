@@ -6036,7 +6036,8 @@ body.nav-drawer-open {
   gap: 12px;
 }
 
-.dz-social-icons-row a {
+.dz-social-icons-row a,
+.dz-social-icons-row span {
   width: 40px;
   height: 40px;
   border-radius: 50%;
@@ -6050,9 +6051,11 @@ body.nav-drawer-open {
   text-decoration: none;
   border: 1px solid rgba(220, 167, 53, 0.28);
   transition: all 0.25s ease;
+  cursor: pointer;
 }
 
-.dz-social-icons-row a:hover {
+.dz-social-icons-row a:hover,
+.dz-social-icons-row span:hover {
   background: var(--color-gold-gradient);
   color: #091D33;
   border-color: var(--color-gold);
@@ -6223,9 +6226,10 @@ body.nav-drawer-open {
   border-radius: 18px;
   overflow: hidden;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
-  cursor: pointer;
+  cursor: default;
+  pointer-events: none;
+  user-select: none;
   border: 2px solid transparent;
-  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .dz-insta-thumb img {
@@ -6233,12 +6237,9 @@ body.nav-drawer-open {
   height: 100%;
   object-fit: cover;
   display: block;
-}
-
-.dz-insta-thumb:hover {
-  transform: translateY(-4px) scale(1.06);
-  border-color: var(--color-gold);
-  box-shadow: 0 8px 24px rgba(220, 167, 53, 0.45);
+  pointer-events: none;
+  -webkit-user-drag: none;
+  user-select: none;
 }
 
 /* Footer Bottom Bar */
