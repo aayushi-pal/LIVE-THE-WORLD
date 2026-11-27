@@ -4056,7 +4056,7 @@ body.nav-drawer-open {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 1.0rem;
+  gap: 1.5rem;
   padding: 0 2.5rem;
   overflow: hidden;
 }
@@ -4065,8 +4065,8 @@ body.nav-drawer-open {
 .himalayas-panorama-wrap {
   position: relative;
   z-index: 2;
-  width: 48%;
-  max-width: 780px;
+  width: 42%;
+  max-width: 620px;
   margin-left: 1%;
   margin-bottom: -6px;
   display: flex;
@@ -4098,6 +4098,7 @@ body.nav-drawer-open {
   align-items: flex-start;
   justify-content: flex-end;
   padding-bottom: 80px;
+  padding-right: 28px;
   margin-left: auto;
   user-select: none;
 }
@@ -4118,16 +4119,16 @@ body.nav-drawer-open {
 /* Giant LIVES THE WORLD Typography (Matching screenshot's warm cream SEARCH letters) */
 .marquee-banner-headline {
   font-family: 'Figtree', sans-serif;
-  font-size: clamp(3.2rem, 5.0vw, 5.0rem);
+  font-size: clamp(3.3rem, 5.0vw, 5.3rem);
   font-weight: 900;
-  line-height: 0.88;
+  line-height: 1.02;
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: #FFE6BA;
   white-space: nowrap;
   margin: 0;
   display: inline-block;
-  transform: scaleY(1.35);
+  transform: scaleY(1.50);
   transform-origin: bottom left;
   transition: color 0.3s ease;
   text-shadow: 0 2px 5px rgba(254, 179, 0, 0.08);

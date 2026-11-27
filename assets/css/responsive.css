@@ -1000,15 +1000,20 @@ object {
   }
 
   .himalayas-panorama-wrap {
-    width: 48%;
+    width: 42%;
   }
 
   .himalayas-panorama-img {
     max-height: 250px;
   }
 
+  .marquee-banner-right-box {
+    padding-right: 20px;
+  }
+
   .marquee-banner-headline {
-    font-size: clamp(2.8rem, 5.5vw, 4.8rem);
+    font-size: clamp(1.9rem, 3.5vw, 3.2rem);
+    letter-spacing: 0.02em;
   }
 
   .marquee-banner-popular-tag {
@@ -1065,8 +1070,8 @@ object {
   }
 
   .marquee-banner-headline {
-    font-size: clamp(2.2rem, 6.8vw, 3.6rem);
-    letter-spacing: 0.04em;
+    font-size: clamp(1.35rem, 4.5vw, 2.2rem);
+    letter-spacing: 0.02em;
   }
 }
 
@@ -1106,7 +1111,8 @@ object {
   }
 
   .marquee-banner-headline {
-    font-size: 1.85rem;
+    font-size: clamp(1.05rem, 4.2vw, 1.45rem);
+    letter-spacing: 0.01em;
   }
 }
 
@@ -2436,7 +2442,8 @@ iframe {
   }
 
   .contact-input-field {
-    font-size: 16px !important; /* Prevents auto zoom on iOS Safari */
+    font-size: 16px !important;
+    /* Prevents auto zoom on iOS Safari */
     min-height: 48px !important;
     padding: 12px 14px !important;
     border-radius: 10px !important;
@@ -2589,6 +2596,7 @@ iframe {
 
 /* --- H. FLUID CONTAINER GUTTERS & PADDING --- */
 @media (max-width: 576px) {
+
   .site-container,
   .destination-container,
   .about-container,
