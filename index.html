@@ -4,9 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lives The World - Manali, Parvati Valley & Shimla</title>
-  <meta name="description" content="Explore Manali, Parvati Valley, and Shimla with Lives The World. Curated Himalayan tour packages, premium fleet transport, and authentic adventures.">
-  <meta name="keywords" content="Lives The World, Himachal tours, Manali tour packages, Parvati Valley trek, Shimla hill retreat, Himachal Pradesh travel, luxury tempo traveller, Himalayan holidays">
+  <title>LIVES THE WORLD Adventure & Mobility Company</title>
+  <meta name="description"
+    content="Explore Manali, Parvati Valley, and Shimla with Lives The World. Curated Himalayan tour packages, premium fleet transport, and authentic adventures.">
+  <meta name="keywords"
+    content="Lives The World, Himachal tours, Manali tour packages, Parvati Valley trek, Shimla hill retreat, Himachal Pradesh travel, luxury tempo traveller, Himalayan holidays">
   <meta name="author" content="Lives The World">
   <meta name="publisher" content="Lives The World">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -18,7 +20,8 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Lives The World - Manali, Parvati Valley & Shimla">
-  <meta property="og:description" content="Explore Manali, Parvati Valley, and Shimla with Lives The World. Curated Himalayan tour packages, premium fleet, and unforgettable journeys.">
+  <meta property="og:description"
+    content="Explore Manali, Parvati Valley, and Shimla with Lives The World. Curated Himalayan tour packages, premium fleet, and unforgettable journeys.">
   <meta property="og:url" content="https://livestheworld.in/">
   <meta property="og:site_name" content="Lives The World">
   <meta property="og:image" content="https://livestheworld.in/assets/images/bg-parvati.jpg">
@@ -29,7 +32,7 @@
   <meta name="twitter:description" content="Explore Manali, Parvati Valley, and Shimla with Lives The World.">
   <meta name="twitter:image" content="https://livestheworld.in/assets/images/bg-parvati.jpg">
 
-      <!-- Favicon -->
+  <!-- Favicon -->
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192x192.png">
   <link rel="icon" type="image/png" sizes="96x96" href="assets/images/favicon-96x96.png">
@@ -50,67 +53,16 @@
     rel="stylesheet">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=4.2">
   <!-- Responsive Stylesheet -->
-  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/responsive.css?v=4.2">
+  <script src="assets/js/components.js?v=4.2"></script>
 </head>
 
 <body>
 
-  <!-- ==================== SECTION 1: STICKY NAVIGATION BAR ==================== -->
-  <header class="ltw-navbar" id="siteHeader">
-    <div class="navbar-wrapper">
-      <div class="navbar-container">
-
-        <!-- Logo Left Side -->
-        <a href="index.html" class="brand-logo-link" title="Lives The World">
-          <img src="assets/images/logo.png" alt="Lives The World Logo" class="brand-logo-img">
-        </a>
-
-        <!-- Menu in the Centre: Home, About Us, Destination, Fleet, Tour Packages, Gallery -->
-        <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
-          <div class="mobile-nav-header">
-            <img src="assets/images/logo.png" alt="Lives The World Logo" class="brand-logo-img"
-              style="height: 48px; width: auto;">
-            <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close Navigation Menu">&times;</button>
-          </div>
-          <div class="mobile-nav-links">
-            <a href="index.html" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a>
-            <a href="about.html" class="nav-link"><i class="fa-solid fa-compass"></i> About Us</a>
-            <a href="destinations.html" class="nav-link"><i class="fa-solid fa-mountain-sun"></i> Destination</a>
-            <a href="fleet.html" class="nav-link"><i class="fa-solid fa-car-side"></i> Fleet</a>
-            <a href="tours.html" class="nav-link"><i class="fa-solid fa-map-location-dot"></i> Tour Packages</a>
-            <a href="gallery.html" class="nav-link"><i class="fa-solid fa-images"></i> Gallery</a>
-            <a href="contact.html" class="nav-link mobile-only-link"><i class="fa-solid fa-phone"></i> Contact Us</a>
-          </div>
-          <div class="mobile-nav-footer">
-            <a href="contact.html" class="mobile-cta-btn"><i class="fa-solid fa-phone"></i> Contact Us</a>
-            <div class="mobile-nav-contact">
-              <i class="fa-solid fa-phone"></i> <a href="tel:+918764044003">+91 87640 44003</a>
-            </div>
-          </div>
-        </nav>
-
-        <!-- Right Side: Contact Us Button & Mobile Hamburger Toggle Button -->
-        <div class="navbar-right-box">
-          <a href="contact.html" class="navbar-contact-btn">
-            <span>Contact Us</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
-          <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation menu"
-            aria-expanded="false">
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-          </button>
-        </div>
-
-      </div>
-    </div>
-  </header>
-
-  <!-- Mobile Navigation Backdrop Overlay -->
-  <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+  <!-- Reusable Header Component -->
+  <site-header></site-header>
 
   <!-- ==================== SECTION 2: HERO BANNER & HORIZONTAL DESTINATION SLIDER ==================== -->
   <section class="ltw-hero-banner travlla-hero-banner" id="home">
@@ -307,7 +259,7 @@
           <line x1="116" y1="152" x2="115" y2="158" stroke="#1C3F44" stroke-width="2.5" />
           <path d="M 104 163 C 104 158, 122 158, 122 163 L 126 174 C 127 178, 116 182, 108 180 L 102 172 Z"
             fill="#114479" />
-          <path d="M 106 166 L 122 166 L 120 176 L 104 175 Z" fill="#DCA735" />
+          <path d="M 106 166 L 122 166 L 120 176 L 104 175 Z" fill="#FEB300" />
           <circle cx="113" cy="158" r="4.5" fill="#E53935" />
           <path d="M 114 157 Q 117 158 116 160" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
         </g>
@@ -369,7 +321,7 @@
           <path d="M 102 163 C 102 158, 120 158, 120 163 L 124 175 C 124 180, 114 183, 106 181 L 100 172 Z"
             fill="#1C3F44" />
           <path d="M 104 166 L 118 166 L 116 176 L 102 175 Z" fill="#00BCD4" />
-          <circle cx="111" cy="158" r="4.5" fill="#DCA735" />
+          <circle cx="111" cy="158" r="4.5" fill="#FEB300" />
           <path d="M 112 157 Q 115 158 114 160" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
         </g>
       </svg>
@@ -398,13 +350,13 @@
 
             <!-- Flying Paraglider at the start of the thread -->
             <g class="tours-thread-paraglider" transform="translate(130, 30) rotate(-12) scale(0.42)">
-              <path d="M 12 36 C 30 8, 110 8, 128 36 C 105 26, 75 20, 42 26 Z" fill="#DCA735" />
+              <path d="M 12 36 C 30 8, 110 8, 128 36 C 105 26, 75 20, 42 26 Z" fill="#FEB300" />
               <path d="M 22 34 C 36 15, 102 15, 118 34 C 98 26, 72 22, 44 26 Z" fill="#114479" />
               <line x1="22" y1="34" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
               <line x1="48" y1="26" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
               <line x1="92" y1="26" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
               <line x1="118" y1="34" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
-              <circle cx="70" cy="72" r="5" fill="#DCA735" />
+              <circle cx="70" cy="72" r="5" fill="#FEB300" />
             </g>
           </svg>
         </div>
@@ -417,30 +369,54 @@
         <div class="destination-photo-card">
           <div class="card-image-wrap">
             <img src="assets/images/bg-parvati.jpg" alt="Parvati Valley" class="destination-img">
+            <button type="button" class="dest-photo-inquire-tag" onclick="inquirePopularDestination('Parvati Valley');" title="Inquire on WhatsApp (+91 87640 44003)" aria-label="Inquire Parvati Valley on WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i> Inquire
+            </button>
           </div>
-          <a href="parvati-valley-escape.html" class="card-pill-btn" title="View Parvati Valley Escape">
-            <span>Parvati Valley</span>
-          </a>
+          <div class="card-pill-btn">
+            <a href="parvati-valley-escape.html" class="card-dest-name-link" title="View Parvati Valley Escape">
+              <span>Parvati Valley</span>
+            </a>
+            <button type="button" class="card-dest-inquire-btn" onclick="inquirePopularDestination('Parvati Valley');" title="Inquire on WhatsApp (+91 87640 44003)" aria-label="Inquire Parvati Valley on WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i> Inquire
+            </button>
+          </div>
         </div>
 
-        <!-- Card 3: Shimla -->
+        <!-- Card 2: Shimla -->
         <div class="destination-photo-card">
           <div class="card-image-wrap">
             <img src="assets/images/bg-shimla-img.jpg" alt="Shimla" class="destination-img">
+            <button type="button" class="dest-photo-inquire-tag" onclick="inquirePopularDestination('Shimla');" title="Inquire on WhatsApp (+91 87640 44003)" aria-label="Inquire Shimla on WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i> Inquire
+            </button>
           </div>
-          <a href="shimla-hill-retreat.html" class="card-pill-btn" title="View Shimla Hill Retreat">
-            <span>Shimla</span>
-          </a>
+          <div class="card-pill-btn">
+            <a href="shimla-hill-retreat.html" class="card-dest-name-link" title="View Shimla Hill Retreat">
+              <span>Shimla</span>
+            </a>
+            <button type="button" class="card-dest-inquire-btn" onclick="inquirePopularDestination('Shimla');" title="Inquire on WhatsApp (+91 87640 44003)" aria-label="Inquire Shimla on WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i> Inquire
+            </button>
+          </div>
         </div>
 
-        <!-- Card 4: Manali Peaks -->
+        <!-- Card 3: Manali Peaks -->
         <div class="destination-photo-card">
           <div class="card-image-wrap">
             <img src="assets/images/Manali.jpg" alt="Manali Snow Peaks" class="destination-img">
+            <button type="button" class="dest-photo-inquire-tag" onclick="inquirePopularDestination('Manali');" title="Inquire on WhatsApp (+91 87640 44003)" aria-label="Inquire Manali on WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i> Inquire
+            </button>
           </div>
-          <a href="manali-mountain-adventure.html" class="card-pill-btn" title="View Manali Mountain Adventure">
-            <span>Manali</span>
-          </a>
+          <div class="card-pill-btn">
+            <a href="manali-mountain-adventure.html" class="card-dest-name-link" title="View Manali Mountain Adventure">
+              <span>Manali</span>
+            </a>
+            <button type="button" class="card-dest-inquire-btn" onclick="inquirePopularDestination('Manali');" title="Inquire on WhatsApp (+91 87640 44003)" aria-label="Inquire Manali on WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i> Inquire
+            </button>
+          </div>
         </div>
 
       </div>
@@ -551,8 +527,8 @@
               <svg width="215" height="175" viewBox="0 0 120 100" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <defs>
                   <linearGradient id="expParagliderWing" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="#DCA735" />
-                    <stop offset="45%" stop-color="#F3C644" />
+                    <stop offset="0%" stop-color="#FEB300" />
+                    <stop offset="45%" stop-color="#FEB300" />
                     <stop offset="100%" stop-color="#114479" />
                   </linearGradient>
                   <filter id="gliderShad" x="-20%" y="-20%" width="150%" height="150%">
@@ -577,7 +553,7 @@
                 <line x1="104" y1="36" x2="62" y2="76" stroke="#114479" stroke-width="1.2" stroke-opacity="0.8" />
                 <!-- Pilot and Tandem Harness in Gliding Motion -->
                 <circle cx="62" cy="74" r="5" fill="#114479" />
-                <circle cx="63" cy="73" r="2.5" fill="#DCA735" />
+                <circle cx="63" cy="73" r="2.5" fill="#FEB300" />
                 <path d="M 58 78 C 57 86, 67 88, 70 83 L 66 78 Z" fill="#04363a" />
                 <path d="M 66 82 L 74 87" stroke="#114479" stroke-width="2.5" stroke-linecap="round" />
               </svg>
@@ -706,7 +682,7 @@
               </div>
               <div class="stat-text-wrap">
                 <span class="stat-label">Tours Success</span>
-                <span class="stat-number">2+</span>
+                <span class="stat-number">5+</span>
               </div>
             </div>
 
@@ -782,10 +758,10 @@
               <svg class="step-card-icon-svg" width="62" height="62" viewBox="0 0 64 64" fill="none"
                 xmlns="http://www.w3.org/2000/svg" aria-label="Exclusive Mountain Trip Icon">
                 <!-- Radiant Sun in Top-Right -->
-                <circle cx="48" cy="16" r="5" stroke="#DCA735" stroke-width="2" fill="none" />
-                <line x1="48" y1="8" x2="48" y2="6" stroke="#DCA735" stroke-width="2" stroke-linecap="round" />
-                <line x1="56" y1="16" x2="58" y2="16" stroke="#DCA735" stroke-width="2" stroke-linecap="round" />
-                <line x1="54" y1="10" x2="56" y2="8" stroke="#DCA735" stroke-width="2" stroke-linecap="round" />
+                <circle cx="48" cy="16" r="5" stroke="#FEB300" stroke-width="2" fill="none" />
+                <line x1="48" y1="8" x2="48" y2="6" stroke="#FEB300" stroke-width="2" stroke-linecap="round" />
+                <line x1="56" y1="16" x2="58" y2="16" stroke="#FEB300" stroke-width="2" stroke-linecap="round" />
+                <line x1="54" y1="10" x2="56" y2="8" stroke="#FEB300" stroke-width="2" stroke-linecap="round" />
 
                 <!-- Majestic Himalayan Mountain Peaks -->
                 <path d="M6 54L24 24L36 40L42 32L58 54H6Z" stroke="#114479" stroke-width="2.3" stroke-linecap="round"
@@ -796,14 +772,14 @@
                   stroke-linejoin="round" />
 
                 <!-- Soaring Paraglider Above Peaks -->
-                <path d="M14 18C20 8 36 8 42 18C36 14 20 14 14 18Z" stroke="#DCA735" stroke-width="2.2"
+                <path d="M14 18C20 8 36 8 42 18C36 14 20 14 14 18Z" stroke="#FEB300" stroke-width="2.2"
                   stroke-linecap="round" stroke-linejoin="round" fill="none" />
                 <line x1="18" y1="17" x2="28" y2="25" stroke="#114479" stroke-width="1.4" />
                 <line x1="38" y1="17" x2="28" y2="25" stroke="#114479" stroke-width="1.4" />
                 <circle cx="28" cy="25" r="1.8" fill="#114479" />
 
                 <!-- Base Mountain Stream / Trail -->
-                <path d="M14 58C20 56 26 60 32 58C38 56 44 60 50 58" stroke="#DCA735" stroke-width="2"
+                <path d="M14 58C20 56 26 60 32 58C38 56 44 60 50 58" stroke="#FEB300" stroke-width="2"
                   stroke-linecap="round" />
               </svg>
             </div>
@@ -825,18 +801,18 @@
                 <!-- Calendar Ticket Frame -->
                 <rect x="10" y="12" width="44" height="44" rx="8" stroke="#114479" stroke-width="2.3" fill="none" />
                 <!-- Binder Rings at Top -->
-                <line x1="20" y1="7" x2="20" y2="15" stroke="#DCA735" stroke-width="2.5" stroke-linecap="round" />
-                <line x1="44" y1="7" x2="44" y2="15" stroke="#DCA735" stroke-width="2.5" stroke-linecap="round" />
+                <line x1="20" y1="7" x2="20" y2="15" stroke="#FEB300" stroke-width="2.5" stroke-linecap="round" />
+                <line x1="44" y1="7" x2="44" y2="15" stroke="#FEB300" stroke-width="2.5" stroke-linecap="round" />
                 <!-- Header Divider Bar -->
                 <line x1="10" y1="23" x2="54" y2="23" stroke="#114479" stroke-width="2" />
 
                 <!-- Confirmed Checkmark Circle -->
-                <circle cx="32" cy="38" r="11" stroke="#DCA735" stroke-width="2" fill="none" />
+                <circle cx="32" cy="38" r="11" stroke="#FEB300" stroke-width="2" fill="none" />
                 <path d="M26 38L30 42L38 34" stroke="#114479" stroke-width="2.5" stroke-linecap="round"
                   stroke-linejoin="round" />
 
                 <!-- Instant Booking Accent Star -->
-                <path d="M46 32L47 35L50 36L47 37L46 40L45 37L42 36L45 35Z" fill="#DCA735" />
+                <path d="M46 32L47 35L50 36L47 37L46 40L45 37L42 36L45 35Z" fill="#FEB300" />
               </svg>
             </div>
             <h3 class="step-title">Easy Booking</h3>
@@ -856,11 +832,11 @@
                 xmlns="http://www.w3.org/2000/svg" aria-label="Professional Mountain Guide Icon">
                 <!-- Guide Head & Explorer Cap -->
                 <circle cx="32" cy="21" r="7" stroke="#114479" stroke-width="2.2" fill="none" />
-                <path d="M22 17C22 13 42 13 42 17" stroke="#DCA735" stroke-width="2.2" stroke-linecap="round" />
-                <path d="M20 18H44" stroke="#DCA735" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M22 17C22 13 42 13 42 17" stroke="#FEB300" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M20 18H44" stroke="#FEB300" stroke-width="2.2" stroke-linecap="round" />
 
                 <!-- Backpack Bedroll Behind Shoulders -->
-                <rect x="15" y="27" width="34" height="6" rx="3" stroke="#DCA735" stroke-width="1.8" fill="none" />
+                <rect x="15" y="27" width="34" height="6" rx="3" stroke="#FEB300" stroke-width="1.8" fill="none" />
 
                 <!-- Shoulders & Torso -->
                 <path d="M19 33C19 33 22 42 32 42C42 42 45 33 45 33" stroke="#114479" stroke-width="2.2"
@@ -876,7 +852,7 @@
                 <!-- Location Pin Marker -->
                 <circle cx="48" cy="11" r="4" stroke="#114479" stroke-width="2" fill="none" />
                 <path d="M48 15V19" stroke="#114479" stroke-width="2" stroke-linecap="round" />
-                <circle cx="48" cy="11" r="1.5" fill="#DCA735" />
+                <circle cx="48" cy="11" r="1.5" fill="#FEB300" />
               </svg>
             </div>
             <h3 class="step-title">Professional Guide</h3>
@@ -1067,7 +1043,7 @@
         <line x1="50" y1="32" x2="70" y2="76" stroke="#114479" stroke-width="1.3" opacity="0.8" />
         <line x1="90" y1="32" x2="70" y2="76" stroke="#114479" stroke-width="1.3" opacity="0.8" />
         <line x1="116" y1="40" x2="70" y2="76" stroke="#114479" stroke-width="1.3" opacity="0.8" />
-        <circle cx="70" cy="76" r="4.5" fill="#DCA735" />
+        <circle cx="70" cy="76" r="4.5" fill="#FEB300" />
       </svg>
     </div>
 
@@ -1089,13 +1065,13 @@
 
             <!-- Flying Paraglider at the start of the thread -->
             <g class="tours-thread-paraglider" transform="translate(130, 30) rotate(-12) scale(0.42)">
-              <path d="M 12 36 C 30 8, 110 8, 128 36 C 105 26, 75 20, 42 26 Z" fill="#DCA735" />
+              <path d="M 12 36 C 30 8, 110 8, 128 36 C 105 26, 75 20, 42 26 Z" fill="#FEB300" />
               <path d="M 22 34 C 36 15, 102 15, 118 34 C 98 26, 72 22, 44 26 Z" fill="#114479" />
               <line x1="22" y1="34" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
               <line x1="48" y1="26" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
               <line x1="92" y1="26" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
               <line x1="118" y1="34" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
-              <circle cx="70" cy="72" r="5" fill="#DCA735" />
+              <circle cx="70" cy="72" r="5" fill="#FEB300" />
             </g>
           </svg>
         </div>
@@ -1112,7 +1088,8 @@
           <div class="light-vehicle-body">
             <small class="light-vehicle-tag">4X4 ALL-TERRAIN · SPITI, ROHTANG &amp; HIGH PASSES</small>
             <h3 class="light-vehicle-heading">4x4 Mountain Jeep</h3>
-            <p class="light-vehicle-copy">High-ground-clearance 4WD expedition Jeep built for Rohtang Pass, Spiti Valley, rugged mountain terrains, and off-road thrills.</p>
+            <p class="light-vehicle-copy">High-ground-clearance 4WD expedition Jeep built for Rohtang Pass, Spiti
+              Valley, rugged mountain terrains, and off-road thrills.</p>
             <label class="light-driver-label" for="home-driver-jeep">Do you need a driver?
               <select id="home-driver-jeep" class="light-driver-select"
                 aria-label="Driver preference for 4x4 Mountain Jeep">
@@ -1130,14 +1107,17 @@
         <!-- Vehicle 2: Tempo Traveller (20+ Seats) -->
         <article class="light-vehicle-card">
           <div class="light-vehicle-img-wrap">
-            <img src="assets/images/tempo-traveller.jpg" alt="Luxury Tempo Traveller (20+ Seats)" class="light-vehicle-img" loading="lazy">
+            <img src="assets/images/tempo-traveller.jpg" alt="Luxury Tempo Traveller (20+ Seats)"
+              class="light-vehicle-img" loading="lazy">
           </div>
           <div class="light-vehicle-body">
             <small class="light-vehicle-tag">LARGE GROUPS · 20 SEATS &amp; MORE</small>
             <h3 class="light-vehicle-heading">Tempo Traveller (20+ Seats)</h3>
-            <p class="light-vehicle-copy">Spacious 20+ seater maharaja pushback recliners, wide panoramic windows, and ample luggage carrier for large groups and family holidays.</p>
+            <p class="light-vehicle-copy">Spacious 20+ seater maharaja pushback recliners, wide panoramic windows, and
+              ample luggage carrier for large groups and family holidays.</p>
             <label class="light-driver-label" for="home-driver-tempo">Do you need a driver?
-              <select id="home-driver-tempo" class="light-driver-select" aria-label="Driver preference for Tempo Traveller">
+              <select id="home-driver-tempo" class="light-driver-select"
+                aria-label="Driver preference for Tempo Traveller">
                 <option value="With driver">Yes, with hill chauffeur</option>
               </select>
             </label>
@@ -1151,14 +1131,17 @@
         <!-- Vehicle 3: Mahindra Bolero -->
         <article class="light-vehicle-card">
           <div class="light-vehicle-img-wrap">
-            <img src="assets/images/bolero.jpg" alt="Mahindra Bolero Mountain SUV" class="light-vehicle-img" loading="lazy">
+            <img src="assets/images/bolero.jpg" alt="Mahindra Bolero Mountain SUV" class="light-vehicle-img"
+              loading="lazy">
           </div>
           <div class="light-vehicle-body">
             <small class="light-vehicle-tag">RUGGED &amp; RELIABLE · HIMALAYAN ROADS</small>
             <h3 class="light-vehicle-heading">Mahindra Bolero</h3>
-            <p class="light-vehicle-copy">The undisputed workhorse of mountain roads with robust high clearance, sturdy suspension, and rooftop luggage rack for scenic valley travel.</p>
+            <p class="light-vehicle-copy">The undisputed workhorse of mountain roads with robust high clearance, sturdy
+              suspension, and rooftop luggage rack for scenic valley travel.</p>
             <label class="light-driver-label" for="home-driver-bolero">Do you need a driver?
-              <select id="home-driver-bolero" class="light-driver-select" aria-label="Driver preference for Mahindra Bolero">
+              <select id="home-driver-bolero" class="light-driver-select"
+                aria-label="Driver preference for Mahindra Bolero">
                 <option value="With driver">Yes, with mountain driver</option>
                 <option value="Without driver">No, without driver</option>
               </select>
@@ -1260,9 +1243,9 @@
             <svg width="150" height="115" viewBox="0 0 160 120" fill="none" xmlns="http://www.w3.org/2000/svg">
               <defs>
                 <linearGradient id="stepGliderGold" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#F3C644" />
-                  <stop offset="50%" stop-color="#DCA735" />
-                  <stop offset="100%" stop-color="#C48E1D" />
+                  <stop offset="0%" stop-color="#FEB300" />
+                  <stop offset="50%" stop-color="#FEB300" />
+                  <stop offset="100%" stop-color="#FEB300" />
                 </linearGradient>
                 <linearGradient id="stepGliderNavy" x1="0%" y1="0%" x2="100%" y2="0%">
                   <stop offset="0%" stop-color="#114479" />
@@ -1293,7 +1276,7 @@
                 <line x1="106" y1="32" x2="82" y2="78" stroke="#114479" stroke-width="1.3" opacity="0.85" />
                 <line x1="136" y1="40" x2="82" y2="78" stroke="#114479" stroke-width="1.3" opacity="0.85" />
                 <!-- Paraglider Pilot Silhouette -->
-                <circle cx="82" cy="78" r="4.5" fill="#DCA735" />
+                <circle cx="82" cy="78" r="4.5" fill="#FEB300" />
                 <ellipse cx="82" cy="85" rx="3.5" ry="5.5" fill="#114479" />
               </g>
             </svg>
@@ -1309,12 +1292,12 @@
               </defs>
               <g filter="url(#stepGliderGlowLeft)" transform="rotate(-12 80 60)">
                 <path d="M 18 42 C 42 8, 122 8, 146 42 C 118 30, 80 22, 42 30 Z" fill="#114479" />
-                <path d="M 32 38 C 50 18, 114 18, 132 38 C 110 30, 78 26, 48 30 Z" fill="#DCA735" />
+                <path d="M 32 38 C 50 18, 114 18, 132 38 C 110 30, 78 26, 48 30 Z" fill="#FEB300" />
                 <line x1="28" y1="40" x2="82" y2="78" stroke="#114479" stroke-width="1.3" opacity="0.85" />
                 <line x1="58" y1="32" x2="82" y2="78" stroke="#114479" stroke-width="1.3" opacity="0.85" />
                 <line x1="106" y1="32" x2="82" y2="78" stroke="#114479" stroke-width="1.3" opacity="0.85" />
                 <line x1="136" y1="40" x2="82" y2="78" stroke="#114479" stroke-width="1.3" opacity="0.85" />
-                <circle cx="82" cy="78" r="4" fill="#DCA735" />
+                <circle cx="82" cy="78" r="4" fill="#FEB300" />
                 <ellipse cx="82" cy="84" rx="3" ry="5" fill="#114479" />
               </g>
             </svg>
@@ -1471,9 +1454,9 @@
             xmlns="http://www.w3.org/2000/svg">
             <defs>
               <linearGradient id="gliderLeftGold" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#F3C644" />
-                <stop offset="50%" stop-color="#DCA735" />
-                <stop offset="100%" stop-color="#C48E1D" />
+                <stop offset="0%" stop-color="#FEB300" />
+                <stop offset="50%" stop-color="#FEB300" />
+                <stop offset="100%" stop-color="#FEB300" />
               </linearGradient>
               <linearGradient id="gliderLeftNavy" x1="0%" y1="0%" x2="100%" y2="0%">
                 <stop offset="0%" stop-color="#114479" />
@@ -1500,7 +1483,7 @@
               <line x1="110" y1="32" x2="84" y2="82" stroke="#114479" stroke-width="1.4" opacity="0.85" />
               <line x1="142" y1="42" x2="84" y2="82" stroke="#114479" stroke-width="1.4" opacity="0.85" />
               <!-- Pilot Silhouette -->
-              <circle cx="84" cy="82" r="4.5" fill="#DCA735" />
+              <circle cx="84" cy="82" r="4.5" fill="#FEB300" />
               <ellipse cx="84" cy="90" rx="3.5" ry="6" fill="#114479" />
             </g>
           </svg>
@@ -1521,13 +1504,13 @@
 
             <!-- Flying Paraglider at the start of the thread -->
             <g class="tours-thread-paraglider" transform="translate(130, 30) rotate(-12) scale(0.42)">
-              <path d="M 12 36 C 30 8, 110 8, 128 36 C 105 26, 75 20, 42 26 Z" fill="#DCA735" />
+              <path d="M 12 36 C 30 8, 110 8, 128 36 C 105 26, 75 20, 42 26 Z" fill="#FEB300" />
               <path d="M 22 34 C 36 15, 102 15, 118 34 C 98 26, 72 22, 44 26 Z" fill="#114479" />
               <line x1="22" y1="34" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
               <line x1="48" y1="26" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
               <line x1="92" y1="26" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
               <line x1="118" y1="34" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
-              <circle cx="70" cy="72" r="5" fill="#DCA735" />
+              <circle cx="70" cy="72" r="5" fill="#FEB300" />
             </g>
           </svg>
         </div>
@@ -1544,9 +1527,9 @@
               xmlns="http://www.w3.org/2000/svg">
               <defs>
                 <linearGradient id="gliderWingGold" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#F3C644" />
-                  <stop offset="50%" stop-color="#DCA735" />
-                  <stop offset="100%" stop-color="#C48E1D" />
+                  <stop offset="0%" stop-color="#FEB300" />
+                  <stop offset="50%" stop-color="#FEB300" />
+                  <stop offset="100%" stop-color="#FEB300" />
                 </linearGradient>
                 <linearGradient id="gliderWingNavy" x1="0%" y1="0%" x2="100%" y2="0%">
                   <stop offset="0%" stop-color="#114479" />
@@ -1573,7 +1556,7 @@
                 <line x1="110" y1="32" x2="84" y2="82" stroke="#114479" stroke-width="1.4" opacity="0.85" />
                 <line x1="142" y1="42" x2="84" y2="82" stroke="#114479" stroke-width="1.4" opacity="0.85" />
                 <!-- Pilot Silhouette -->
-                <circle cx="84" cy="82" r="4.5" fill="#DCA735" />
+                <circle cx="84" cy="82" r="4.5" fill="#FEB300" />
                 <ellipse cx="84" cy="90" rx="3.5" ry="6" fill="#114479" />
               </g>
             </svg>
@@ -1604,7 +1587,8 @@
           <div class="thumb-avatar-item" data-index="2" role="button" tabindex="0" aria-label="Review by Zeynep Kaya">
             <img src="assets/images/testimonial-thumb-3.jpg" alt="Zeynep Kaya" class="thumb-img">
           </div>
-          <div class="thumb-avatar-item" data-index="3" role="button" tabindex="0" aria-label="Review by Vikram & Priya Sharma">
+          <div class="thumb-avatar-item" data-index="3" role="button" tabindex="0"
+            aria-label="Review by Vikram & Priya Sharma">
             <img src="assets/images/reviewer-vikram-priya.jpg" alt="Vikram & Priya Sharma" class="thumb-img">
           </div>
           <div class="thumb-avatar-item" data-index="4" role="button" tabindex="0" aria-label="Review by Ananya Iyer">
@@ -1684,7 +1668,7 @@
           </text>
         </svg>
         <div class="adventure-badge-center">
-          <img src="assets/images/logo.png" alt="Lives The World Logo" class="adventure-badge-logo">
+          <img src="assets/images/Favicon.png" alt="Live The World Globe Icon" class="adventure-badge-logo">
         </div>
       </div>
 
@@ -1701,132 +1685,11 @@
   </section>
 
   <!-- ==================== SECTION 13: SITE FOOTER ==================== -->
-  <footer class="site-footer" id="contact">
-    <div class="site-container">
-
-      <!-- 4 Columns Grid matching Screenshot 1 -->
-      <div class="dz-footer-main-grid">
-
-        <!-- Col 1: Brand Logo, Himalayan Trails, Description & Social Icons (Facebook, Instagram, LinkedIn) -->
-        <div class="dz-footer-brand-col">
-          <a href="index.html" class="dz-brand-logo-link" title="Lives The World">
-            <img src="assets/images/logo.png" alt="Lives The World Logo" class="dz-footer-logo-img">
-          </a>
-          <p class="dz-brand-slogan-desc">Lives The World brings you unforgettable Himalayan journeys, authentic mountain
-            experiences, and thrilling paragliding adventures.</p>
-          <div class="dz-social-icons-row">
-            <span class="dz-social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></span>
-            <span class="dz-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></span>
-            <span class="dz-social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></span>
-          </div>
-        </div>
-
-        <!-- Col 2: DESTINATIONS -->
-        <div class="dz-footer-menu-col">
-          <h4 class="dz-col-heading">DESTINATIONS</h4>
-          <ul class="dz-footer-nav-list">
-            <li><a href="shimla-hill-retreat.html"><i class="fa-solid fa-chevron-right"></i> Shimla</a></li>
-            <li><a href="manali-mountain-adventure.html"><i class="fa-solid fa-chevron-right"></i> Manali</a></li>
-            <li><a href="parvati-valley-escape.html"><i class="fa-solid fa-chevron-right"></i> Parvati Valley</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 3: EXPLORE -->
-        <div class="dz-footer-menu-col">
-          <h4 class="dz-col-heading">EXPLORE</h4>
-          <ul class="dz-footer-nav-list">
-            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
-            <li><a href="destinations.html"><i class="fa-solid fa-chevron-right"></i> Destinations</a></li>
-            <li><a href="fleet.html"><i class="fa-solid fa-chevron-right"></i> Travel Fleet</a></li>
-            <li><a href="tours.html"><i class="fa-solid fa-chevron-right"></i> Tour Packages</a></li>
-            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right"></i> Gallery</a></li>
-            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 4: CONTACT US with Mobile, Email, Address Badges -->
-        <div class="dz-footer-contact-col">
-          <h4 class="dz-col-heading">CONTACT US</h4>
-          <div class="dz-contact-items-stack">
-            <!-- Mobile -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-phone"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Mobile</span>
-                <a href="tel:+918764044003" class="dz-phone-script">+91 87640 44003</a>
-              </div>
-            </div>
-
-            <!-- Email -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-envelope"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Email</span>
-                <a href="mailto:livetheworld099@gmail.com" class="dz-email-text">livetheworld099@gmail.com</a>
-              </div>
-            </div>
-
-            <!-- Address -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-location-dot"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Address</span>
-                <span class="dz-address-text">55/11 Ronin Tower, New York</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Follow Instagram Strip from Screenshot 2 -->
-      <div class="dz-instagram-row">
-        <h3 class="dz-instagram-title">Follow Instagram</h3>
-        <div class="dz-instagram-grid">
-          <div class="dz-insta-thumb"><img src="assets/images/rafting.jfif" alt="River Rafting Adventure"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/paragliding.jpg" alt="Paragliding in Solang Valley"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/rafting-img.jfif" alt="White Water River Rapids"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/rafting-img-3.jfif" alt="River Expedition Team"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/bg-parvati.jpg" alt="Winter Mountain Trek" loading="lazy">
-          </div>
-          <div class="dz-insta-thumb"><img src="assets/images/Manali.jpg" alt="Manali Valley Riverside" loading="lazy">
-          </div>
-          <div class="dz-insta-thumb"><img src="assets/images/bg-shimla.jpg" alt="Shimla Hillside Town" loading="lazy">
-          </div>
-          <div class="dz-insta-thumb"><img src="assets/images/slider.jfif" alt="Snowboarding Alpine Slopes"
-              loading="lazy"></div>
-        </div>
-      </div>
-
-      <!-- Bottom Bar from Screenshot 2: Copyright -->
-      <div class="dz-footer-bottom">
-        <p class="dz-copyright-text">Copyright © 2026 <span class="dz-highlight-gold">Lives The World</span>. All rights
-          reserved.</p>
-      </div>
-
-    </div>
-  </footer>
-
-  <!-- Floating WhatsApp Action Button -->
-  <a href="https://wa.me/918764044003?text=Hello%20Lives%20The%20World!%20I%20would%20like%20to%20inquire%20about%20a%20tour%20package."
-    class="floating-whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp"
-    title="Chat on WhatsApp">
-    <i class="fa-brands fa-whatsapp"></i>
-    <span class="whatsapp-tooltip">Chat with us</span>
-  </a>
+  <!-- Reusable Footer Component -->
+  <site-footer></site-footer>
 
   <!-- JavaScript -->
-  <script src="assets/js/main.js?v=3.1"></script>
+  <script src="assets/js/main.js?v=4.2"></script>
 </body>
 
 </html>

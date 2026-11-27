@@ -54,67 +54,17 @@
     rel="stylesheet">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=4.2">
   <!-- Responsive Stylesheet -->
-  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/responsive.css?v=4.2">
   <!-- Inner Pages Stylesheet -->
-  <link rel="stylesheet" href="assets/css/inner-pages.css">
+  <link rel="stylesheet" href="assets/css/inner-pages.css?v=4.2">
+  <script src="assets/js/components.js?v=4.2"></script>
 </head>
 
 <body>
-  <!-- ==================== SECTION 1: STICKY NAVIGATION BAR ==================== -->
-  <header class="ltw-navbar travlla-navbar" id="siteHeader">
-    <div class="navbar-wrapper">
-      <div class="navbar-container">
-
-        <!-- Logo Left Side -->
-        <a href="index.html" class="brand-logo-link" title="Lives The World">
-          <img src="assets/images/logo.png" alt="Lives The World Logo" class="brand-logo-img">
-        </a>
-
-        <!-- Menu in the Centre: Home, About Us, Destination, Fleet, Tour Packages, Gallery -->
-        <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
-          <div class="mobile-nav-header">
-            <span class="mobile-nav-brand">Live The <span>World</span></span>
-            <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close Navigation Menu">&times;</button>
-          </div>
-          <div class="mobile-nav-links">
-            <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a>
-            <a href="about.html" class="nav-link active"><i class="fa-solid fa-compass"></i> About Us</a>
-            <a href="destinations.html" class="nav-link"><i class="fa-solid fa-mountain-sun"></i> Destination</a>
-            <a href="fleet.html" class="nav-link"><i class="fa-solid fa-car-side"></i> Fleet</a>
-            <a href="tours.html" class="nav-link"><i class="fa-solid fa-map-location-dot"></i> Tour Packages</a>
-            <a href="gallery.html" class="nav-link"><i class="fa-solid fa-images"></i> Gallery</a>
-            <a href="contact.html" class="nav-link mobile-only-link"><i class="fa-solid fa-phone"></i> Contact Us</a>
-          </div>
-          <div class="mobile-nav-footer">
-            <a href="contact.html" class="mobile-cta-btn"><i class="fa-solid fa-phone"></i> Contact Us</a>
-            <div class="mobile-nav-contact">
-              <i class="fa-solid fa-phone"></i> <a href="tel:+918764044003">+91 87640 44003</a>
-            </div>
-          </div>
-        </nav>
-
-        <!-- Right Side: Contact Us Button & Mobile Hamburger Toggle Button -->
-        <div class="navbar-right-box">
-          <a href="contact.html" class="navbar-contact-btn">
-            <span>Contact Us</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
-          <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation menu"
-            aria-expanded="false">
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-          </button>
-        </div>
-
-      </div>
-    </div>
-  </header>
-
-  <!-- Mobile Navigation Backdrop Overlay -->
-  <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+  <!-- Reusable Header Component -->
+  <site-header></site-header>
   <!-- ==================== SECTION 2: ABOUT US HERO BREADCRUMB BANNER ==================== -->
   <section class="inner-hero-banner" id="about-hero">
     <div class="inner-hero-content">
@@ -290,7 +240,7 @@
           <line x1="116" y1="152" x2="115" y2="158" stroke="#1C3F44" stroke-width="2.5" />
           <path d="M 104 163 C 104 158, 122 158, 122 163 L 126 174 C 127 178, 116 182, 108 180 L 102 172 Z"
             fill="#114479" />
-          <path d="M 106 166 L 122 166 L 120 176 L 104 175 Z" fill="#DCA735" />
+          <path d="M 106 166 L 122 166 L 120 176 L 104 175 Z" fill="#FEB300" />
           <circle cx="113" cy="158" r="4.5" fill="#E53935" />
           <path d="M 114 157 Q 117 158 116 160" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
         </g>
@@ -352,7 +302,7 @@
           <path d="M 102 163 C 102 158, 120 158, 120 163 L 124 175 C 124 180, 114 183, 106 181 L 100 172 Z"
             fill="#1C3F44" />
           <path d="M 104 166 L 118 166 L 116 176 L 102 175 Z" fill="#00BCD4" />
-          <circle cx="111" cy="158" r="4.5" fill="#DCA735" />
+          <circle cx="111" cy="158" r="4.5" fill="#FEB300" />
           <path d="M 112 157 Q 115 158 114 160" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
         </g>
       </svg>
@@ -381,13 +331,13 @@
 
             <!-- Flying Paraglider at the start of the thread -->
             <g class="tours-thread-paraglider" transform="translate(130, 30) rotate(-12) scale(0.42)">
-              <path d="M 12 36 C 30 8, 110 8, 128 36 C 105 26, 75 20, 42 26 Z" fill="#DCA735" />
+              <path d="M 12 36 C 30 8, 110 8, 128 36 C 105 26, 75 20, 42 26 Z" fill="#FEB300" />
               <path d="M 22 34 C 36 15, 102 15, 118 34 C 98 26, 72 22, 44 26 Z" fill="#114479" />
               <line x1="22" y1="34" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
               <line x1="48" y1="26" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
               <line x1="92" y1="26" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
               <line x1="118" y1="34" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
-              <circle cx="70" cy="72" r="5" fill="#DCA735" />
+              <circle cx="70" cy="72" r="5" fill="#FEB300" />
             </g>
           </svg>
         </div>
@@ -400,30 +350,54 @@
         <div class="destination-photo-card">
           <div class="card-image-wrap">
             <img src="assets/images/bg-parvati.jpg" alt="Parvati Valley" class="destination-img">
+            <button type="button" class="dest-photo-inquire-tag" onclick="inquirePopularDestination('Parvati Valley');" title="Inquire on WhatsApp (+91 87640 44003)" aria-label="Inquire Parvati Valley on WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i> Inquire
+            </button>
           </div>
-          <a href="parvati-valley-escape.html" class="card-pill-btn" title="View Parvati Valley Escape">
-            <span>Parvati Valley</span>
-          </a>
+          <div class="card-pill-btn">
+            <a href="parvati-valley-escape.html" class="card-dest-name-link" title="View Parvati Valley Escape">
+              <span>Parvati Valley</span>
+            </a>
+            <button type="button" class="card-dest-inquire-btn" onclick="inquirePopularDestination('Parvati Valley');" title="Inquire on WhatsApp (+91 87640 44003)" aria-label="Inquire Parvati Valley on WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i> Inquire
+            </button>
+          </div>
         </div>
 
         <!-- Card 2: Shimla -->
         <div class="destination-photo-card">
           <div class="card-image-wrap">
             <img src="assets/images/bg-shimla.jpg" alt="Shimla" class="destination-img">
+            <button type="button" class="dest-photo-inquire-tag" onclick="inquirePopularDestination('Shimla');" title="Inquire on WhatsApp (+91 87640 44003)" aria-label="Inquire Shimla on WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i> Inquire
+            </button>
           </div>
-          <a href="shimla-hill-retreat.html" class="card-pill-btn" title="View Shimla Hill Retreat">
-            <span>Shimla</span>
-          </a>
+          <div class="card-pill-btn">
+            <a href="shimla-hill-retreat.html" class="card-dest-name-link" title="View Shimla Hill Retreat">
+              <span>Shimla</span>
+            </a>
+            <button type="button" class="card-dest-inquire-btn" onclick="inquirePopularDestination('Shimla');" title="Inquire on WhatsApp (+91 87640 44003)" aria-label="Inquire Shimla on WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i> Inquire
+            </button>
+          </div>
         </div>
 
         <!-- Card 3: Manali -->
         <div class="destination-photo-card">
           <div class="card-image-wrap">
             <img src="assets/images/Manali.jpg" alt="Manali" class="destination-img">
+            <button type="button" class="dest-photo-inquire-tag" onclick="inquirePopularDestination('Manali');" title="Inquire on WhatsApp (+91 87640 44003)" aria-label="Inquire Manali on WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i> Inquire
+            </button>
           </div>
-          <a href="manali-mountain-adventure.html" class="card-pill-btn" title="View Manali Mountain Adventure">
-            <span>Manali</span>
-          </a>
+          <div class="card-pill-btn">
+            <a href="manali-mountain-adventure.html" class="card-dest-name-link" title="View Manali Mountain Adventure">
+              <span>Manali</span>
+            </a>
+            <button type="button" class="card-dest-inquire-btn" onclick="inquirePopularDestination('Manali');" title="Inquire on WhatsApp (+91 87640 44003)" aria-label="Inquire Manali on WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i> Inquire
+            </button>
+          </div>
         </div>
 
       </div>
@@ -469,13 +443,13 @@
 
           <!-- Flying Paraglider at the start of the thread -->
           <g class="tours-thread-paraglider" transform="translate(130, 30) rotate(-12) scale(0.42)">
-            <path d="M 12 36 C 30 8, 110 8, 128 36 C 105 26, 75 20, 42 26 Z" fill="#DCA735" />
+            <path d="M 12 36 C 30 8, 110 8, 128 36 C 105 26, 75 20, 42 26 Z" fill="#FEB300" />
             <path d="M 22 34 C 36 15, 102 15, 118 34 C 98 26, 72 22, 44 26 Z" fill="#114479" />
             <line x1="22" y1="34" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
             <line x1="48" y1="26" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
             <line x1="92" y1="26" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
             <line x1="118" y1="34" x2="70" y2="72" stroke="#114479" stroke-width="1.8" opacity="0.8" />
-            <circle cx="70" cy="72" r="5" fill="#DCA735" />
+            <circle cx="70" cy="72" r="5" fill="#FEB300" />
           </g>
         </svg>
       </div>
@@ -488,8 +462,8 @@
         <!-- Service Card 1 (Active by Default as in Screenshot) -->
         <div class="amazing-service-card">
           <div class="service-card-inner">
-            <img src="assets/images/WhatsApp Image 2026-10-22 at 1.42.08 PM.jpeg"
-              alt="Himalayan Tour Guide & Gateway Expedition" class="service-card-img" loading="lazy">
+            <img src="assets/images/group-photo-road.jpeg" alt="Himalayan Tour Guide & Gateway Expedition"
+              class="service-card-img" loading="lazy">
           </div>
           <h3 class="service-card-label">Tour Guide</h3>
         </div>
@@ -550,7 +524,7 @@
           </text>
         </svg>
         <div class="adventure-badge-center">
-          <img src="assets/images/logo.png" alt="Lives The World Logo" class="adventure-badge-logo">
+          <img src="assets/images/Favicon.png" alt="Live The World Globe Icon" class="adventure-badge-logo">
         </div>
       </div>
 
@@ -567,133 +541,11 @@
   </section>
 
   <!-- ==================== SECTION 7: SITE FOOTER ==================== -->
-  <footer class="site-footer" id="contact">
-    <div class="site-container">
-
-      <!-- 4 Columns Grid matching Screenshot 1 -->
-      <div class="dz-footer-main-grid">
-
-        <!-- Col 1: Brand Logo, Himalayan Trails, Description & Social Icons (Facebook, Instagram, LinkedIn) -->
-        <div class="dz-footer-brand-col">
-          <a href="index.html" class="dz-brand-logo-link" title="Lives The World">
-            <img src="assets/images/logo.png" alt="Lives The World Logo" class="dz-footer-logo-img">
-          </a>
-          <p class="dz-brand-slogan-desc">Lives The World brings you unforgettable Himalayan journeys, authentic
-            mountain
-            experiences, and thrilling paragliding adventures.</p>
-          <div class="dz-social-icons-row">
-            <span class="dz-social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></span>
-            <span class="dz-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></span>
-            <span class="dz-social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></span>
-          </div>
-        </div>
-
-        <!-- Col 2: DESTINATIONS -->
-        <div class="dz-footer-menu-col">
-          <h4 class="dz-col-heading">DESTINATIONS</h4>
-          <ul class="dz-footer-nav-list">
-            <li><a href="shimla-hill-retreat.html"><i class="fa-solid fa-chevron-right"></i> Shimla</a></li>
-            <li><a href="manali-mountain-adventure.html"><i class="fa-solid fa-chevron-right"></i> Manali</a></li>
-            <li><a href="parvati-valley-escape.html"><i class="fa-solid fa-chevron-right"></i> Parvati Valley</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 3: EXPLORE -->
-        <div class="dz-footer-menu-col">
-          <h4 class="dz-col-heading">EXPLORE</h4>
-          <ul class="dz-footer-nav-list">
-            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
-            <li><a href="destinations.html"><i class="fa-solid fa-chevron-right"></i> Destinations</a></li>
-            <li><a href="fleet.html"><i class="fa-solid fa-chevron-right"></i> Travel Fleet</a></li>
-            <li><a href="tours.html"><i class="fa-solid fa-chevron-right"></i> Tour Packages</a></li>
-            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right"></i> Gallery</a></li>
-            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 4: CONTACT US with Mobile, Email, Address Badges -->
-        <div class="dz-footer-contact-col">
-          <h4 class="dz-col-heading">CONTACT US</h4>
-          <div class="dz-contact-items-stack">
-            <!-- Mobile -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-phone"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Mobile</span>
-                <a href="tel:+918764044003" class="dz-phone-script">+91 87640 44003</a>
-              </div>
-            </div>
-
-            <!-- Email -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-envelope"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Email</span>
-                <a href="mailto:livetheworld099@gmail.com" class="dz-email-text">livetheworld099@gmail.com</a>
-              </div>
-            </div>
-
-            <!-- Address -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-location-dot"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Address</span>
-                <span class="dz-address-text">55/11 Ronin Tower, New York</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Follow Instagram Strip from Screenshot 2 -->
-      <div class="dz-instagram-row">
-        <h3 class="dz-instagram-title">Follow Instagram</h3>
-        <div class="dz-instagram-grid">
-          <div class="dz-insta-thumb"><img src="assets/images/rafting.jfif" alt="River Rafting Adventure"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/paragliding.jpg" alt="Paragliding in Solang Valley"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/rafting-img.jfif" alt="White Water River Rapids"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/rafting-img-3.jfif" alt="River Expedition Team"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/bg-parvati.jpg" alt="Winter Mountain Trek" loading="lazy">
-          </div>
-          <div class="dz-insta-thumb"><img src="assets/images/Manali.jpg" alt="Manali Valley Riverside" loading="lazy">
-          </div>
-          <div class="dz-insta-thumb"><img src="assets/images/bg-shimla.jpg" alt="Shimla Hillside Town" loading="lazy">
-          </div>
-          <div class="dz-insta-thumb"><img src="assets/images/slider.jfif" alt="Snowboarding Alpine Slopes"
-              loading="lazy"></div>
-        </div>
-      </div>
-
-      <!-- Bottom Bar from Screenshot 2: Copyright -->
-      <div class="dz-footer-bottom">
-        <p class="dz-copyright-text">Copyright © 2026 <span class="dz-highlight-gold">Lives The World</span>. All rights
-          reserved.</p>
-      </div>
-
-    </div>
-  </footer>
-
-  <!-- Floating WhatsApp Action Button -->
-  <a href="https://wa.me/918764044003?text=Hello%20Lives%20The%20World!%20I%20would%20like%20to%20inquire%20about%20a%20tour%20package."
-    class="floating-whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp"
-    title="Chat on WhatsApp">
-    <i class="fa-brands fa-whatsapp"></i>
-    <span class="whatsapp-tooltip">Chat with us</span>
-  </a>
+  <!-- Reusable Footer Component -->
+  <site-footer></site-footer>
 
   <!-- JavaScript -->
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=4.2"></script>
 </body>
 
 </html>

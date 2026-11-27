@@ -54,67 +54,17 @@
     rel="stylesheet">
 
   <!-- Main & Responsive Stylesheets -->
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=4.2">
+  <link rel="stylesheet" href="assets/css/responsive.css?v=4.2">
   <!-- Inner Pages Stylesheet -->
-  <link rel="stylesheet" href="assets/css/inner-pages.css">
+  <link rel="stylesheet" href="assets/css/inner-pages.css?v=4.2">
+  <script src="assets/js/components.js?v=4.2"></script>
 </head>
 
 <body>
 
-  <!-- ==================== SECTION 1: STICKY NAVIGATION BAR ==================== -->
-  <header class="ltw-navbar travlla-navbar" id="siteHeader">
-    <div class="navbar-wrapper">
-      <div class="navbar-container">
-
-        <!-- Logo Left Side -->
-        <a href="index.html" class="brand-logo-link" title="Lives The World">
-          <img src="assets/images/logo.png" alt="Lives The World Logo" class="brand-logo-img">
-        </a>
-
-        <!-- Menu in the Centre: Home, About Us, Destination, Fleet, Tour Packages, Gallery -->
-        <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
-          <div class="mobile-nav-header">
-            <span class="mobile-nav-brand">Live The <span>World</span></span>
-            <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close Navigation Menu">&times;</button>
-          </div>
-          <div class="mobile-nav-links">
-            <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a>
-            <a href="about.html" class="nav-link"><i class="fa-solid fa-compass"></i> About Us</a>
-            <a href="destinations.html" class="nav-link"><i class="fa-solid fa-mountain-sun"></i> Destination</a>
-            <a href="fleet.html" class="nav-link"><i class="fa-solid fa-car-side"></i> Fleet</a>
-            <a href="tours.html" class="nav-link active"><i class="fa-solid fa-map-location-dot"></i> Tour Packages</a>
-            <a href="gallery.html" class="nav-link"><i class="fa-solid fa-images"></i> Gallery</a>
-            <a href="contact.html" class="nav-link mobile-only-link"><i class="fa-solid fa-phone"></i> Contact Us</a>
-          </div>
-          <div class="mobile-nav-footer">
-            <a href="contact.html" class="mobile-cta-btn"><i class="fa-solid fa-phone"></i> Contact Us</a>
-            <div class="mobile-nav-contact">
-              <i class="fa-solid fa-phone"></i> <a href="tel:+918764044003">+91 87640 44003</a>
-            </div>
-          </div>
-        </nav>
-
-        <!-- Right Side: Contact Us Button & Mobile Hamburger Toggle Button -->
-        <div class="navbar-right-box">
-          <a href="contact.html" class="navbar-contact-btn">
-            <span>Contact Us</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
-          <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation menu"
-            aria-expanded="false">
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-          </button>
-        </div>
-
-      </div>
-    </div>
-  </header>
-
-  <!-- Mobile Navigation Backdrop Overlay -->
-  <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+    <!-- Reusable Header Component -->
+  <site-header></site-header>
 
   <!-- ==================== SECTION 2: TOUR PACKAGES HERO BREADCRUMB BANNER ==================== -->
   <section class="inner-hero-banner" id="tours-hero">
@@ -190,8 +140,7 @@
         <!-- Package 3: Parvati Valley Luxury Tempo Road Trip -->
         <div class="tour-card-pkg" data-category="parvati weekend">
           <div class="tour-card-thumb">
-            <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.57 PM.jpeg"
-              alt="Parvati Valley Mountain River Crossing">
+            <img src="assets/images/bg-parvati.jpg" alt="Parvati Valley Mountain River Crossing">
             <span class="tour-card-badge"><i class="fa-solid fa-mountain"></i> Parvati Valley, HP</span>
             <span class="tour-card-price-tag">Starting ₹5,999</span>
           </div>
@@ -228,7 +177,7 @@
               with mountain-view bonfire nights.</p>
             <div class="tour-card-footer">
               <span class="tour-duration"><i class="fa-regular fa-clock"></i> 3 Days / 2 Nights</span>
-              <a href="contact.html" class="tour-book-btn">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="contact.html?tour=Solang+Valley+Tandem+Paragliding+%26+Camping#contactForm" class="tour-book-btn">Book with Offer <i class="fa-solid fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -236,8 +185,7 @@
         <!-- Package 5: Triund & Dharamshala Spiritual Trail -->
         <div class="tour-card-pkg" data-category="weekend">
           <div class="tour-card-thumb">
-            <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.22 PM.jpeg"
-              alt="Triund Snowline and Mountain Ridge">
+            <img src="assets/images/kangra.png" alt="Triund Snowline and Mountain Ridge">
             <span class="tour-card-badge"><i class="fa-solid fa-mountain"></i> Dharamshala, HP</span>
             <span class="tour-card-price-tag">Starting ₹5,999</span>
           </div>
@@ -251,7 +199,7 @@
               serene Tibetan monasteries.</p>
             <div class="tour-card-footer">
               <span class="tour-duration"><i class="fa-regular fa-clock"></i> 4 Days / 3 Nights</span>
-              <a href="contact.html" class="tour-book-btn">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="contact.html?tour=Triund+Ridge+Trek+%26+McLeodGanj+Culture#contactForm" class="tour-book-btn">Book with Offer <i class="fa-solid fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -273,7 +221,7 @@
               off-road 4WD expedition vehicle.</p>
             <div class="tour-card-footer">
               <span class="tour-duration"><i class="fa-regular fa-clock"></i> 6 Days / 5 Nights</span>
-              <a href="contact.html" class="tour-book-btn">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="contact.html?tour=Rohtang+Pass+%26+Spiti+Valley+4x4+Safari+Tour#contactForm" class="tour-book-btn">Book with Offer <i class="fa-solid fa-arrow-right"></i></a>
             </div>
           </div>
         </div>
@@ -284,128 +232,10 @@
   </section>
 
   <!-- ==================== SECTION 4: SITE FOOTER ==================== -->
-  <footer class="site-footer" id="contact">
-    <div class="site-container">
-      <div class="dz-footer-main-grid">
+    <!-- Reusable Footer Component -->
+  <site-footer></site-footer>
 
-        <!-- Col 1: Brand Logo & Description -->
-        <div class="dz-footer-brand-col">
-          <a href="index.html" class="dz-brand-logo-link" title="Lives The World">
-            <img src="assets/images/logo.png" alt="Lives The World Logo" class="dz-footer-logo-img">
-          </a>
-          <p class="dz-brand-slogan-desc">Lives The World brings you unforgettable Himalayan journeys, authentic
-            mountain experiences, and thrilling paragliding adventures.</p>
-          <div class="dz-social-icons-row">
-            <span class="dz-social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></span>
-            <span class="dz-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></span>
-            <span class="dz-social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></span>
-          </div>
-        </div>
-
-        <!-- Col 2: DESTINATIONS -->
-        <div class="dz-footer-menu-col">
-          <h4 class="dz-col-heading">DESTINATIONS</h4>
-          <ul class="dz-footer-nav-list">
-            <li><a href="shimla-hill-retreat.html"><i class="fa-solid fa-chevron-right"></i> Shimla</a></li>
-            <li><a href="manali-mountain-adventure.html"><i class="fa-solid fa-chevron-right"></i> Manali</a></li>
-            <li><a href="parvati-valley-escape.html"><i class="fa-solid fa-chevron-right"></i> Parvati Valley</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 3: EXPLORE -->
-        <div class="dz-footer-menu-col">
-          <h4 class="dz-col-heading">EXPLORE</h4>
-          <ul class="dz-footer-nav-list">
-            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
-            <li><a href="destinations.html"><i class="fa-solid fa-chevron-right"></i> Destinations</a></li>
-            <li><a href="fleet.html"><i class="fa-solid fa-chevron-right"></i> Travel Fleet</a></li>
-            <li><a href="tours.html"><i class="fa-solid fa-chevron-right"></i> Tour Packages</a></li>
-            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right"></i> Gallery</a></li>
-            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 4: CONTACT US with Mobile, Email, Address Badges -->
-        <div class="dz-footer-contact-col">
-          <h4 class="dz-col-heading">CONTACT US</h4>
-          <div class="dz-contact-items-stack">
-            <!-- Mobile -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-phone"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Mobile</span>
-                <a href="tel:+918764044003" class="dz-phone-script">+91 87640 44003</a>
-              </div>
-            </div>
-
-            <!-- Email -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-envelope"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Email</span>
-                <a href="mailto:livetheworld099@gmail.com" class="dz-email-text">livetheworld099@gmail.com</a>
-              </div>
-            </div>
-
-            <!-- Address -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-location-dot"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Address</span>
-                <span class="dz-address-text">55/11 Ronin Tower, New York</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Follow Instagram Strip from Screenshot 2 -->
-      <div class="dz-instagram-row">
-        <h3 class="dz-instagram-title">Follow Instagram</h3>
-        <div class="dz-instagram-grid">
-          <div class="dz-insta-thumb"><img src="assets/images/rafting.jfif" alt="River Rafting Adventure"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/paragliding.jpg" alt="Paragliding in Solang Valley"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/rafting-img.jfif" alt="White Water River Rapids"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/rafting-img-3.jfif" alt="River Expedition Team"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/bg-parvati.jpg" alt="Winter Mountain Trek" loading="lazy">
-          </div>
-          <div class="dz-insta-thumb"><img src="assets/images/Manali.jpg" alt="Manali Valley Riverside" loading="lazy">
-          </div>
-          <div class="dz-insta-thumb"><img src="assets/images/bg-shimla.jpg" alt="Shimla Hillside Town" loading="lazy">
-          </div>
-          <div class="dz-insta-thumb"><img src="assets/images/slider.jfif" alt="Snowboarding Alpine Slopes"
-              loading="lazy"></div>
-        </div>
-      </div>
-
-      <!-- Bottom Bar from Screenshot 2: Copyright -->
-      <div class="dz-footer-bottom">
-        <p class="dz-copyright-text">Copyright © 2026 <span class="dz-highlight-gold">Lives The World</span>. All rights
-          reserved.</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Floating WhatsApp Action Button -->
-  <a href="https://wa.me/918764044003?text=Hello%20Lives%20The%20World!%20I%20would%20like%20to%20inquire%20about%20a%20tour%20package."
-    class="floating-whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp"
-    title="Chat on WhatsApp">
-    <i class="fa-brands fa-whatsapp"></i>
-    <span class="whatsapp-tooltip">Chat with us</span>
-  </a>
-
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=4.2"></script>
 </body>
 
 </html>

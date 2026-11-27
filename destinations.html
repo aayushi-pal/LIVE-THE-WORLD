@@ -7,7 +7,8 @@
   <title>Destinations - Lives The World Himalayan Holidays</title>
   <meta name="description"
     content="Explore popular Himalayan destinations with Lives The World: Shimla, Manali, Solang Valley, Parvati Valley, Kasol, and Tosh.">
-  <meta name="keywords" content="Himachal destinations, Manali sightseeing, Parvati Valley trip, Shimla holiday, Kasol travel, Lives The World">
+  <meta name="keywords"
+    content="Himachal destinations, Manali sightseeing, Parvati Valley trip, Shimla holiday, Kasol travel, Lives The World">
   <meta name="author" content="Lives The World">
   <meta name="publisher" content="Lives The World">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -19,7 +20,8 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Destinations - Lives The World Himalayan Holidays">
-  <meta property="og:description" content="Explore popular Himalayan destinations with Lives The World: Shimla, Manali, and Parvati Valley.">
+  <meta property="og:description"
+    content="Explore popular Himalayan destinations with Lives The World: Shimla, Manali, and Parvati Valley.">
   <meta property="og:url" content="https://livestheworld.in/destinations">
   <meta property="og:site_name" content="Lives The World">
   <meta property="og:image" content="https://livestheworld.in/assets/images/bg-shimla.jpg">
@@ -30,7 +32,7 @@
   <meta name="twitter:description" content="Explore popular Himalayan destinations with Lives The World.">
   <meta name="twitter:image" content="https://livestheworld.in/assets/images/bg-shimla.jpg">
 
-      <!-- Favicon -->
+  <!-- Favicon -->
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192x192.png">
   <link rel="icon" type="image/png" sizes="96x96" href="assets/images/favicon-96x96.png">
@@ -51,67 +53,17 @@
     rel="stylesheet">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=4.2">
   <!-- Responsive Stylesheet -->
-  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/responsive.css?v=4.2">
   <!-- Inner Pages Stylesheet -->
-  <link rel="stylesheet" href="assets/css/inner-pages.css">
+  <link rel="stylesheet" href="assets/css/inner-pages.css?v=4.2">
+  <script src="assets/js/components.js?v=4.2"></script>
 </head>
 
 <body>
-  <!-- ==================== SECTION 1: STICKY NAVIGATION BAR ==================== -->
-  <header class="ltw-navbar travlla-navbar" id="siteHeader">
-    <div class="navbar-wrapper">
-      <div class="navbar-container">
-
-        <!-- Logo Left Side -->
-        <a href="index.html" class="brand-logo-link" title="Lives The World">
-          <img src="assets/images/logo.png" alt="Lives The World Logo" class="brand-logo-img">
-        </a>
-
-        <!-- Menu in the Centre: Home, About Us, Destination, Fleet, Tour Packages, Gallery -->
-        <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
-          <div class="mobile-nav-header">
-            <img src="assets/images/logo.png" alt="Lives The World Logo" class="brand-logo-img" style="height: 48px; width: auto;">
-            <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close Navigation Menu">&times;</button>
-          </div>
-          <div class="mobile-nav-links">
-            <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a>
-            <a href="about.html" class="nav-link"><i class="fa-solid fa-compass"></i> About Us</a>
-            <a href="destinations.html" class="nav-link active"><i class="fa-solid fa-mountain-sun"></i> Destination</a>
-            <a href="fleet.html" class="nav-link"><i class="fa-solid fa-car-side"></i> Fleet</a>
-            <a href="tours.html" class="nav-link"><i class="fa-solid fa-map-location-dot"></i> Tour Packages</a>
-            <a href="gallery.html" class="nav-link"><i class="fa-solid fa-images"></i> Gallery</a>
-            <a href="contact.html" class="nav-link mobile-only-link"><i class="fa-solid fa-phone"></i> Contact Us</a>
-          </div>
-          <div class="mobile-nav-footer">
-            <a href="contact.html" class="mobile-cta-btn"><i class="fa-solid fa-phone"></i> Contact Us</a>
-            <div class="mobile-nav-contact">
-              <i class="fa-solid fa-phone"></i> <a href="tel:+918764044003">+91 87640 44003</a>
-            </div>
-          </div>
-        </nav>
-
-        <!-- Right Side: Contact Us Button & Mobile Hamburger Toggle Button -->
-        <div class="navbar-right-box">
-          <a href="contact.html" class="navbar-contact-btn">
-            <span>Contact Us</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
-          <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation menu"
-            aria-expanded="false">
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-          </button>
-        </div>
-
-      </div>
-    </div>
-  </header>
-
-  <!-- Mobile Navigation Backdrop Overlay -->
-  <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+  <!-- Reusable Header Component -->
+  <site-header></site-header>
 
   <!-- ==================== SECTION 2: HERO BREADCRUMB BANNER ==================== -->
   <section class="inner-hero-banner" id="destinations-hero">
@@ -164,7 +116,10 @@
           <div class="dest-card-actions">
             <a href="shimla-hill-retreat.html" class="btn-dest-explore">View Shimla Package <i
                 class="fa-solid fa-arrow-right"></i></a>
-            <a href="https://wa.me/918764044003?text=Hello%20Live%20The%20World%20Team!%20I%20would%20like%20to%20inquire%20about%20the%20Shimla%20destination%20tour." class="btn-dest-book" target="_blank" rel="noopener noreferrer">Inquire Now</a>
+            <a href="https://wa.me/918764044003?text=*Popular%20Destination%20Inquiry%20%7C%20Lives%20The%20World*%0A%E2%80%A2%20Destination%3A%20Shimla%20-%20Queen%20of%20the%20Hills%0A%E2%80%A2%20Highlights%3A%20Historic%20Ridge%2C%20Jakhu%20Temple%2C%20Kufri%20Snow%20Viewpoint%0APlease%20share%20tour%20itinerary%20and%20availability."
+              class="btn-dest-book" target="_blank" rel="noopener noreferrer"
+              onclick="inquirePopularDestination('Shimla'); return false;"><i class="fa-brands fa-whatsapp"></i> Inquire
+              Now</a>
           </div>
         </div>
       </article>
@@ -196,7 +151,10 @@
           <div class="dest-card-actions">
             <a href="manali-mountain-adventure.html" class="btn-dest-explore">View Manali Package <i
                 class="fa-solid fa-arrow-right"></i></a>
-            <a href="https://wa.me/918764044003?text=Hello%20Live%20The%20World%20Team!%20I%20would%20like%20to%20inquire%20about%20the%20Manali%20and%20Solang%20Valley%20destination%20tour." class="btn-dest-book" target="_blank" rel="noopener noreferrer">Inquire Now</a>
+            <a href="https://wa.me/918764044003?text=*Popular%20Destination%20Inquiry%20%7C%20Lives%20The%20World*%0A%E2%80%A2%20Destination%3A%20Manali%20%26%20Solang%20Valley%0A%E2%80%A2%20Highlights%3A%20Solang%20Paragliding%2C%20Rohtang%20Pass%2C%20River%20Rafting%0APlease%20share%20tour%20itinerary%20and%20availability."
+              class="btn-dest-book" target="_blank" rel="noopener noreferrer"
+              onclick="inquirePopularDestination('Manali'); return false;"><i class="fa-brands fa-whatsapp"></i> Inquire
+              Now</a>
           </div>
         </div>
       </article>
@@ -227,7 +185,10 @@
           <div class="dest-card-actions">
             <a href="parvati-valley-escape.html" class="btn-dest-explore">View Parvati Package <i
                 class="fa-solid fa-arrow-right"></i></a>
-            <a href="https://wa.me/918764044003?text=Hello%20Live%20The%20World%20Team!%20I%20would%20like%20to%20inquire%20about%20the%20Parvati%20Valley%20and%20Kasol%20destination%20tour." class="btn-dest-book" target="_blank" rel="noopener noreferrer">Inquire Now</a>
+            <a href="https://wa.me/918764044003?text=*Popular%20Destination%20Inquiry%20%7C%20Lives%20The%20World*%0A%E2%80%A2%20Destination%3A%20Parvati%20Valley%20%26%20Kasol%0A%E2%80%A2%20Highlights%3A%20Riverside%20Camping%2C%20Manikaran%20Hot%20Springs%2C%20Tosh%0APlease%20share%20tour%20itinerary%20and%20availability."
+              class="btn-dest-book" target="_blank" rel="noopener noreferrer"
+              onclick="inquirePopularDestination('Parvati Valley'); return false;"><i class="fa-brands fa-whatsapp"></i>
+              Inquire Now</a>
           </div>
         </div>
       </article>
@@ -280,7 +241,7 @@
             flight, or family vacation today.</p>
           <div class="cta-actions">
             <a href="contact.html" class="btn-cta-primary"><i class="fa-solid fa-calendar-check"></i> Plan My Trip</a>
-            <a href="fleet.html" class="btn-cta-secondary"><i class="fa-solid fa-car"></i> View Our Fleet</a>
+            <a href="fleet.html" class="btn-cta-secondary"><i class="fa-solid fa-car"></i> 4x4 Experiences</a>
           </div>
         </div>
       </div>
@@ -288,130 +249,11 @@
   </section>
 
   <!-- ==================== SECTION 7: SITE FOOTER ==================== -->
-  <footer class="site-footer" id="contact">
-    <div class="site-container">
-      <div class="dz-footer-main-grid">
-
-        <!-- Col 1: Brand Logo & Description -->
-        <div class="dz-footer-brand-col">
-          <a href="index.html" class="dz-brand-logo-link" title="Lives The World">
-            <img src="assets/images/logo.png" alt="Lives The World Logo" class="dz-footer-logo-img">
-          </a>
-          <p class="dz-brand-slogan-desc">Lives The World brings you unforgettable Himalayan journeys, authentic mountain
-            experiences, and thrilling paragliding adventures.</p>
-          <div class="dz-social-icons-row">
-            <span class="dz-social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></span>
-            <span class="dz-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></span>
-            <span class="dz-social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></span>
-          </div>
-        </div>
-
-        <!-- Col 2: DESTINATIONS -->
-        <div class="dz-footer-menu-col">
-          <h4 class="dz-col-heading">DESTINATIONS</h4>
-          <ul class="dz-footer-nav-list">
-            <li><a href="shimla-hill-retreat.html"><i class="fa-solid fa-chevron-right"></i> Shimla</a></li>
-            <li><a href="manali-mountain-adventure.html"><i class="fa-solid fa-chevron-right"></i> Manali</a></li>
-            <li><a href="parvati-valley-escape.html"><i class="fa-solid fa-chevron-right"></i> Parvati Valley</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 3: EXPLORE -->
-        <div class="dz-footer-menu-col">
-          <h4 class="dz-col-heading">EXPLORE</h4>
-          <ul class="dz-footer-nav-list">
-            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
-            <li><a href="destinations.html"><i class="fa-solid fa-chevron-right"></i> Destinations</a></li>
-            <li><a href="fleet.html"><i class="fa-solid fa-chevron-right"></i> Travel Fleet</a></li>
-            <li><a href="tours.html"><i class="fa-solid fa-chevron-right"></i> Tour Packages</a></li>
-            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right"></i> Gallery</a></li>
-            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 4: CONTACT US -->
-        <div class="dz-footer-contact-col">
-          <h4 class="dz-col-heading">CONTACT US</h4>
-          <div class="dz-contact-items-stack">
-            <!-- Mobile -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-phone"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Mobile</span>
-                <a href="tel:+918764044003" class="dz-phone-script">+91 87640 44003</a>
-              </div>
-            </div>
-
-            <!-- Email -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-envelope"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Email</span>
-                <a href="mailto:livetheworld099@gmail.com" class="dz-email-text">livetheworld099@gmail.com</a>
-              </div>
-            </div>
-
-            <!-- Address -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-location-dot"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Address</span>
-                <span class="dz-address-text">The Mall Road, Near Ridge, Shimla, HP 171001</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Follow Instagram Strip -->
-      <div class="dz-instagram-row">
-        <h3 class="dz-instagram-title">Follow Instagram</h3>
-        <div class="dz-instagram-grid">
-          <div class="dz-insta-thumb"><img src="assets/images/rafting.jfif" alt="River Rafting Adventure"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/paragliding.jpg" alt="Paragliding in Solang Valley"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/rafting-img.jfif" alt="White Water River Rapids"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/rafting-img-3.jfif" alt="River Expedition Team"
-              loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/bg-parvati.jpg" alt="Winter Mountain Trek" loading="lazy">
-          </div>
-          <div class="dz-insta-thumb"><img src="assets/images/Manali.jpg" alt="Manali Valley Riverside" loading="lazy">
-          </div>
-          <div class="dz-insta-thumb"><img src="assets/images/bg-shimla.jpg" alt="Shimla Hillside Town" loading="lazy">
-          </div>
-          <div class="dz-insta-thumb"><img src="assets/images/slider.jfif" alt="Snowboarding Alpine Slopes"
-              loading="lazy"></div>
-        </div>
-      </div>
-
-      <!-- Bottom Bar: Copyright -->
-      <div class="dz-footer-bottom">
-        <p class="dz-copyright-text">Copyright © 2026 <span class="dz-highlight-gold">Lives The World</span>. All rights
-          reserved.</p>
-      </div>
-
-    </div>
-  </footer>
-
-  <!-- Floating WhatsApp Action Button -->
-  <a href="https://wa.me/918764044003?text=Hello%20Lives%20The%20World!%20I%20would%20like%20to%20inquire%20about%20a%20destination."
-    class="floating-whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp"
-    title="Chat on WhatsApp">
-    <i class="fa-brands fa-whatsapp"></i>
-    <span class="whatsapp-tooltip">Chat with us</span>
-  </a>
+  <!-- Reusable Footer Component -->
+  <site-footer></site-footer>
 
   <!-- JavaScript -->
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=4.2"></script>
 </body>
 
 </html>

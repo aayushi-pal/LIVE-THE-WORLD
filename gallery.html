@@ -7,7 +7,8 @@
   <title>Gallery - Lives The World Travel Memories</title>
   <meta name="description"
     content="Immerse yourself in breathtaking Himalayan landscapes, mountain summits, and cultural trails with Lives The World.">
-  <meta name="keywords" content="Himachal photo gallery, Manali photos, Parvati Valley travel pictures, Shimla photography, Lives The World gallery">
+  <meta name="keywords"
+    content="Himachal photo gallery, Manali photos, Parvati Valley travel pictures, Shimla photography, Lives The World gallery">
   <meta name="author" content="Lives The World">
   <meta name="publisher" content="Lives The World">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -19,7 +20,8 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gallery - Lives The World Travel Memories">
-  <meta property="og:description" content="Immerse yourself in breathtaking Himalayan landscapes, mountain summits, and cultural trails with Lives The World.">
+  <meta property="og:description"
+    content="Immerse yourself in breathtaking Himalayan landscapes, mountain summits, and cultural trails with Lives The World.">
   <meta property="og:url" content="https://livestheworld.in/gallery">
   <meta property="og:site_name" content="Lives The World">
   <meta property="og:image" content="https://livestheworld.in/assets/images/bg-parvati.jpg">
@@ -27,10 +29,11 @@
   <!-- Twitter Card Meta Tags -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Gallery - Lives The World Travel Memories">
-  <meta name="twitter:description" content="Immerse yourself in breathtaking Himalayan landscapes with Lives The World.">
+  <meta name="twitter:description"
+    content="Immerse yourself in breathtaking Himalayan landscapes with Lives The World.">
   <meta name="twitter:image" content="https://livestheworld.in/assets/images/bg-parvati.jpg">
 
-      <!-- Favicon -->
+  <!-- Favicon -->
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192x192.png">
   <link rel="icon" type="image/png" sizes="96x96" href="assets/images/favicon-96x96.png">
@@ -51,66 +54,17 @@
     rel="stylesheet">
 
   <!-- Main & Responsive Stylesheets -->
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=4.2">
+  <link rel="stylesheet" href="assets/css/responsive.css?v=4.2">
   <!-- Inner Pages Stylesheet -->
-  <link rel="stylesheet" href="assets/css/inner-pages.css">
+  <link rel="stylesheet" href="assets/css/inner-pages.css?v=4.2">
+  <script src="assets/js/components.js?v=4.2"></script>
 </head>
 
 <body>
 
-  <!-- ==================== SECTION 1: STICKY NAVIGATION BAR ==================== -->
-  <header class="ltw-navbar travlla-navbar" id="siteHeader">
-    <div class="navbar-wrapper">
-      <div class="navbar-container">
-
-        <!-- Logo Left Side -->
-        <a href="index.html" class="brand-logo-link" title="Lives The World">
-          <img src="assets/images/logo.png" alt="Lives The World Logo" class="brand-logo-img">
-        </a>
-
-        <!-- Menu in the Centre: Home, About Us, Destination, Fleet, Tour Packages, Gallery -->
-        <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
-          <div class="mobile-nav-header">
-            <span class="mobile-nav-brand">Live The <span>World</span></span>
-            <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close Navigation Menu">&times;</button>
-          </div>
-          <div class="mobile-nav-links">
-            <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a>
-            <a href="about.html" class="nav-link"><i class="fa-solid fa-compass"></i> About Us</a>
-            <a href="destinations.html" class="nav-link"><i class="fa-solid fa-mountain-sun"></i> Destination</a>
-            <a href="fleet.html" class="nav-link"><i class="fa-solid fa-car-side"></i> Fleet</a>
-            <a href="tours.html" class="nav-link"><i class="fa-solid fa-map-location-dot"></i> Tour Packages</a>
-            <a href="gallery.html" class="nav-link active"><i class="fa-solid fa-images"></i> Gallery</a>
-            <a href="contact.html" class="nav-link mobile-only-link"><i class="fa-solid fa-phone"></i> Contact Us</a>
-          </div>
-          <div class="mobile-nav-footer">
-            <a href="contact.html" class="mobile-cta-btn"><i class="fa-solid fa-phone"></i> Contact Us</a>
-            <div class="mobile-nav-contact">
-              <i class="fa-solid fa-phone"></i> <a href="tel:+918764044003">+91 87640 44003</a>
-            </div>
-          </div>
-        </nav>
-
-        <!-- Right Side: Contact Us Button & Mobile Hamburger Toggle Button -->
-        <div class="navbar-right-box">
-          <a href="contact.html" class="navbar-contact-btn">
-            <span>Contact Us</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
-          <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation menu" aria-expanded="false">
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-          </button>
-        </div>
-
-      </div>
-    </div>
-  </header>
-
-  <!-- Mobile Navigation Backdrop Overlay -->
-  <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+      <!-- Reusable Header Component -->
+  <site-header></site-header>
 
   <!-- ==================== SECTION 2: PHOTO GALLERY HERO BREADCRUMB BANNER ==================== -->
   <section class="inner-hero-banner" id="gallery-hero">
@@ -138,7 +92,7 @@
       <div class="gallery-collage-grid">
         <!-- Item 1: Langza Buddha Statue Spiti Valley -->
         <div class="gallery-item g-item-1">
-          <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.31 PM (1).jpeg" alt="Langza Buddha Statue Spiti Valley" loading="lazy">
+          <img src="assets/images/lahaul-spiti.jpeg" alt="Langza Buddha Statue Spiti Valley" loading="lazy">
           <div class="gallery-overlay">
             <h4>Langza Buddha Statue</h4>
             <span>Spiti Valley 4,400m</span>
@@ -148,7 +102,7 @@
 
         <!-- Item 2: Himalayan Family Retreat Panorama -->
         <div class="gallery-item g-item-2">
-          <img src="assets/images/WhatsApp Image 2026-10-22 at 1.42.03 PM.jpeg" alt="Himalayan Family Retreat with Snow Peaks" loading="lazy">
+          <img src="assets/images/group-photo.jpeg" alt="Himalayan Family Retreat with Snow Peaks" loading="lazy">
           <div class="gallery-overlay">
             <h4>Himalayan Family Retreat</h4>
             <span>Snow Peaks Panorama</span>
@@ -158,7 +112,7 @@
 
         <!-- Item 3: Kinnaur Rock Tunnel Gateway -->
         <div class="gallery-item g-item-3">
-          <img src="assets/images/WhatsApp Image 2026-10-22 at 1.42.08 PM.jpeg" alt="Kinnaur Rock Tunnel Expedition" loading="lazy">
+          <img src="assets/images/bolero.jpg" alt="Kinnaur Rock Tunnel Expedition" loading="lazy">
           <div class="gallery-overlay">
             <h4>Kinnaur Rock Tunnel</h4>
             <span>Himalayan Gateway Expedition</span>
@@ -168,7 +122,7 @@
 
         <!-- Item 4: Key Monastery Spiti Valley -->
         <div class="gallery-item g-item-4">
-          <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.32 PM.jpeg" alt="Key Monastery Spiti Valley" loading="lazy">
+          <img src="assets/images/hotel.jpeg" alt="Key Monastery Spiti Valley" loading="lazy">
           <div class="gallery-overlay">
             <h4>Key Monastery</h4>
             <span>Ancient Spiti Heritage</span>
@@ -178,7 +132,7 @@
 
         <!-- Item 5: High Mountain Suspension Bridge -->
         <div class="gallery-item g-item-5">
-          <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.57 PM.jpeg" alt="High Mountain Suspension Bridge Crossing" loading="lazy">
+          <img src="assets/images/group-bridge.jpeg" alt="High Mountain Suspension Bridge Crossing" loading="lazy">
           <div class="gallery-overlay">
             <h4>Himalayan Suspension Bridge</h4>
             <span>High Gorge Valley Crossing</span>
@@ -188,7 +142,7 @@
 
         <!-- Item 6: Kinnaur Cliff Route Mountain Road -->
         <div class="gallery-item g-item-6">
-          <img src="assets/images/WhatsApp Image 2026-10-22 at 1.42.05 PM.jpeg" alt="Kinnaur Cliff Route Mountain Road" loading="lazy">
+          <img src="assets/images/group-photo-road.jpeg" alt="Kinnaur Cliff Route Mountain Road" loading="lazy">
           <div class="gallery-overlay">
             <h4>Kinnaur Cliff Route</h4>
             <span>Dramatic Mountain Highway</span>
@@ -203,7 +157,7 @@
         <h2 class="gallery-watermark-title">PLACE IN THE WORLD</h2>
       </div>
 
-            <!-- Dual Direction Continuous Photo Sliders (Row 1: Right-to-Left, Row 2: Left-to-Right) -->
+      <!-- Dual Direction Continuous Photo Sliders (Row 1: Right-to-Left, Row 2: Left-to-Right) -->
       <div class="gallery-dual-slider-section" aria-label="Himalayan Photo Showcase Sliders">
 
         <!-- Row 1: Slide Right to Left (Continuous) -->
@@ -211,23 +165,23 @@
           <div class="gallery-slider-track track-move-left">
             <!-- Set 1 -->
             <div class="slider-strip-item">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.10 PM.jpeg" alt="Spiti River Boulder Valley with Snow Peaks" loading="lazy">
+              <img src="assets/images/rivers.jpeg" alt="Spiti River Boulder Valley with Snow Peaks" loading="lazy">
               <span class="slider-photo-caption">Spiti River Valley</span>
             </div>
             <div class="slider-strip-item">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.27 PM.jpeg" alt="World's Highest Post Office Hikkim" loading="lazy">
+              <img src="assets/images/old-post-office-.jpeg" alt="World's Highest Post Office Hikkim" loading="lazy">
               <span class="slider-photo-caption">Hikkim Post Office</span>
             </div>
             <div class="slider-strip-item">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.22 PM.jpeg" alt="Glacier Stream and Himalayan Snow Peaks" loading="lazy">
+              <img src="assets/images/sun-with-river.jpeg" alt="Glacier Stream and Himalayan Snow Peaks" loading="lazy">
               <span class="slider-photo-caption">Glacier Stream</span>
             </div>
             <div class="slider-strip-item">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.31 PM (1).jpeg" alt="Langza Buddha Statue Spiti Valley" loading="lazy">
+              <img src="assets/images/lahaul-spiti.jpeg" alt="Langza Buddha Statue Spiti Valley" loading="lazy">
               <span class="slider-photo-caption">Langza Buddha Statue</span>
             </div>
             <div class="slider-strip-item">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.32 PM.jpeg" alt="Key Monastery Spiti Valley" loading="lazy">
+              <img src="assets/images/hotel.jpeg" alt="Key Monastery Spiti Valley" loading="lazy">
               <span class="slider-photo-caption">Key Monastery</span>
             </div>
             <div class="slider-strip-item">
@@ -239,41 +193,41 @@
               <span class="slider-photo-caption">Manali River Pines</span>
             </div>
             <div class="slider-strip-item">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.28 PM (1).jpeg" alt="Senior Travelers at Hikkim Post Office" loading="lazy">
+              <img src="assets/images/senior-old-couple-.jpeg" alt="Senior Travelers at Hikkim Post Office" loading="lazy">
               <span class="slider-photo-caption">Hikkim Travelers</span>
             </div>
 
             <!-- Set 1 Duplicate for Infinite Seamless Loop -->
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.10 PM.jpeg" alt="" loading="lazy">
+              <img src="assets/images/rivers.jpeg" alt="Spiti River Valley" loading="lazy">
               <span class="slider-photo-caption">Spiti River Valley</span>
             </div>
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.27 PM.jpeg" alt="" loading="lazy">
+              <img src="assets/images/old-post-office-.jpeg" alt="Hikkim Post Office" loading="lazy">
               <span class="slider-photo-caption">Hikkim Post Office</span>
             </div>
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.22 PM.jpeg" alt="" loading="lazy">
+              <img src="assets/images/sun-with-river.jpeg" alt="Glacier Stream" loading="lazy">
               <span class="slider-photo-caption">Glacier Stream</span>
             </div>
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.31 PM (1).jpeg" alt="" loading="lazy">
+              <img src="assets/images/lahaul-spiti.jpeg" alt="Langza Buddha Statue" loading="lazy">
               <span class="slider-photo-caption">Langza Buddha Statue</span>
             </div>
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.32 PM.jpeg" alt="" loading="lazy">
+              <img src="assets/images/hotel.jpeg" alt="Key Monastery" loading="lazy">
               <span class="slider-photo-caption">Key Monastery</span>
             </div>
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/paragliding.jpg" alt="" loading="lazy">
+              <img src="assets/images/paragliding.jpg" alt="Solang Paragliding" loading="lazy">
               <span class="slider-photo-caption">Solang Paragliding</span>
             </div>
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/Manali.jpg" alt="" loading="lazy">
+              <img src="assets/images/Manali.jpg" alt="Manali River Pines" loading="lazy">
               <span class="slider-photo-caption">Manali River Pines</span>
             </div>
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.28 PM (1).jpeg" alt="" loading="lazy">
+              <img src="assets/images/senior-old-couple-.jpeg" alt="Hikkim Travelers" loading="lazy">
               <span class="slider-photo-caption">Hikkim Travelers</span>
             </div>
           </div>
@@ -284,27 +238,27 @@
           <div class="gallery-slider-track track-move-right">
             <!-- Set 2 -->
             <div class="slider-strip-item">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.42.08 PM.jpeg" alt="Kinnaur Rock Tunnel Expedition" loading="lazy">
+              <img src="assets/images/jeep.jpg" alt="Kinnaur Rock Tunnel Expedition" loading="lazy">
               <span class="slider-photo-caption">Kinnaur Rock Tunnel</span>
             </div>
             <div class="slider-strip-item">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.42.05 PM.jpeg" alt="Kinnaur Cliff Route Mountain Road" loading="lazy">
+              <img src="assets/images/group-photo-road.jpeg" alt="Kinnaur Cliff Route Mountain Road" loading="lazy">
               <span class="slider-photo-caption">Kinnaur Cliff Highway</span>
             </div>
             <div class="slider-strip-item">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.57 PM.jpeg" alt="High Mountain Suspension Bridge Crossing" loading="lazy">
+              <img src="assets/images/group-bridge.jpeg" alt="High Mountain Suspension Bridge Crossing" loading="lazy">
               <span class="slider-photo-caption">Gorge Suspension Bridge</span>
             </div>
             <div class="slider-strip-item">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.20 PM (1).jpeg" alt="Himalayan Stupa Under Moonlit Sky" loading="lazy">
+              <img src="assets/images/night-sky.jpeg" alt="Himalayan Stupa Under Moonlit Sky" loading="lazy">
               <span class="slider-photo-caption">Moonlit Mountain Stupa</span>
             </div>
             <div class="slider-strip-item">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.42.03 PM.jpeg" alt="Himalayan Family Retreat with Snow Peaks" loading="lazy">
+              <img src="assets/images/couple-with-hills.jpeg" alt="Himalayan Family Retreat with Snow Peaks" loading="lazy">
               <span class="slider-photo-caption">Alpine Cottage Resort</span>
             </div>
             <div class="slider-strip-item">
-              <img src="assets/images/rafting.jfif" alt="White Water River Rafting Adventure" loading="lazy">
+              <img src="assets/images/rafting.png" alt="White Water River Rafting Rapids in Beas River" loading="lazy">
               <span class="slider-photo-caption">River Rafting Rapids</span>
             </div>
             <div class="slider-strip-item">
@@ -312,164 +266,58 @@
               <span class="slider-photo-caption">Shimla Heritage Ridge</span>
             </div>
             <div class="slider-strip-item">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.42.07 PM.jpeg" alt="Kinnaur Rock Cliff Roadside" loading="lazy">
+              <img src="assets/images/senior-couple-road.jpeg" alt="Kinnaur Rock Cliff Roadside" loading="lazy">
               <span class="slider-photo-caption">Kinnaur Rock Cliff</span>
             </div>
 
             <!-- Set 2 Duplicate for Infinite Seamless Loop -->
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.42.08 PM.jpeg" alt="" loading="lazy">
+              <img src="assets/images/jeep.jpg" alt="Kinnaur Rock Tunnel Expedition" loading="lazy">
               <span class="slider-photo-caption">Kinnaur Rock Tunnel</span>
             </div>
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.42.05 PM.jpeg" alt="" loading="lazy">
+              <img src="assets/images/group-photo-road.jpeg" alt="Kinnaur Cliff Highway" loading="lazy">
               <span class="slider-photo-caption">Kinnaur Cliff Highway</span>
             </div>
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.57 PM.jpeg" alt="" loading="lazy">
+              <img src="assets/images/group-bridge.jpeg" alt="Gorge Suspension Bridge" loading="lazy">
               <span class="slider-photo-caption">Gorge Suspension Bridge</span>
             </div>
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.41.20 PM (1).jpeg" alt="" loading="lazy">
+              <img src="assets/images/night-sky.jpeg" alt="Moonlit Mountain Stupa" loading="lazy">
               <span class="slider-photo-caption">Moonlit Mountain Stupa</span>
             </div>
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.42.03 PM.jpeg" alt="" loading="lazy">
+              <img src="assets/images/couple-with-hills.jpeg" alt="Alpine Cottage Resort" loading="lazy">
               <span class="slider-photo-caption">Alpine Cottage Resort</span>
             </div>
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/rafting.jfif" alt="" loading="lazy">
+              <img src="assets/images/rafting.png" alt="River Rafting Rapids" loading="lazy">
               <span class="slider-photo-caption">River Rafting Rapids</span>
             </div>
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/bg-shimla.jpg" alt="" loading="lazy">
+              <img src="assets/images/bg-shimla.jpg" alt="Shimla Heritage Ridge" loading="lazy">
               <span class="slider-photo-caption">Shimla Heritage Ridge</span>
             </div>
             <div class="slider-strip-item" aria-hidden="true">
-              <img src="assets/images/WhatsApp Image 2026-10-22 at 1.42.07 PM.jpeg" alt="" loading="lazy">
+              <img src="assets/images/senior-couple-road.jpeg" alt="Kinnaur Rock Cliff" loading="lazy">
               <span class="slider-photo-caption">Kinnaur Rock Cliff</span>
             </div>
           </div>
         </div>
-
       </div>
+    </div>
     </div>
   </section>
 
   <!-- ==================== SECTION 4: SITE FOOTER ==================== -->
-  <footer class="site-footer" id="contact">
-    <div class="site-container">
-      <div class="dz-footer-main-grid">
+    <!-- Reusable Footer Component -->
+  <site-footer></site-footer>
 
-        <!-- Col 1: Brand Logo & Description -->
-        <div class="dz-footer-brand-col">
-          <a href="index.html" class="dz-brand-logo-link" title="Lives The World">
-            <img src="assets/images/logo.png" alt="Lives The World Logo" class="dz-footer-logo-img">
-          </a>
-          <p class="dz-brand-slogan-desc">Lives The World brings you unforgettable Himalayan journeys, authentic mountain experiences, and thrilling paragliding adventures.</p>
-          <div class="dz-social-icons-row">
-            <span class="dz-social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></span>
-            <span class="dz-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></span>
-            <span class="dz-social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></span>
-          </div>
-        </div>
 
-        <!-- Col 2: DESTINATIONS -->
-        <div class="dz-footer-menu-col">
-          <h4 class="dz-col-heading">DESTINATIONS</h4>
-          <ul class="dz-footer-nav-list">
-            <li><a href="shimla-hill-retreat.html"><i class="fa-solid fa-chevron-right"></i> Shimla</a></li>
-            <li><a href="manali-mountain-adventure.html"><i class="fa-solid fa-chevron-right"></i> Manali</a></li>
-            <li><a href="parvati-valley-escape.html"><i class="fa-solid fa-chevron-right"></i> Parvati Valley</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 3: EXPLORE -->
-        <div class="dz-footer-menu-col">
-          <h4 class="dz-col-heading">EXPLORE</h4>
-          <ul class="dz-footer-nav-list">
-            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
-            <li><a href="destinations.html"><i class="fa-solid fa-chevron-right"></i> Destinations</a></li>
-            <li><a href="fleet.html"><i class="fa-solid fa-chevron-right"></i> Travel Fleet</a></li>
-            <li><a href="tours.html"><i class="fa-solid fa-chevron-right"></i> Tour Packages</a></li>
-            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right"></i> Gallery</a></li>
-            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 4: CONTACT US with Mobile, Email, Address Badges -->
-        <div class="dz-footer-contact-col">
-          <h4 class="dz-col-heading">CONTACT US</h4>
-          <div class="dz-contact-items-stack">
-            <!-- Mobile -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-phone"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Mobile</span>
-                <a href="tel:+918764044003" class="dz-phone-script">+91 87640 44003</a>
-              </div>
-            </div>
-
-            <!-- Email -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-envelope"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Email</span>
-                <a href="mailto:livetheworld099@gmail.com" class="dz-email-text">livetheworld099@gmail.com</a>
-              </div>
-            </div>
-
-            <!-- Address -->
-            <div class="dz-contact-badge-item">
-              <div class="dz-badge-circle">
-                <i class="fa-solid fa-location-dot"></i>
-              </div>
-              <div class="dz-badge-content">
-                <span class="dz-contact-label">Address</span>
-                <span class="dz-address-text">The Mall Road, Near Ridge, Shimla, HP 171001</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Follow Instagram Strip from Screenshot 2 -->
-      <div class="dz-instagram-row">
-        <h3 class="dz-instagram-title">Follow Instagram</h3>
-        <div class="dz-instagram-grid">
-          <div class="dz-insta-thumb"><img src="assets/images/rafting.jfif" alt="River Rafting Adventure" loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/paragliding.jpg" alt="Paragliding in Solang Valley" loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/rafting-img.jfif" alt="White Water River Rapids" loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/rafting-img-3.jfif" alt="River Expedition Team" loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/bg-parvati.jpg" alt="Winter Mountain Trek" loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/Manali.jpg" alt="Manali Valley Riverside" loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/bg-shimla.jpg" alt="Shimla Hillside Town" loading="lazy"></div>
-          <div class="dz-insta-thumb"><img src="assets/images/slider.jfif" alt="Snowboarding Alpine Slopes" loading="lazy"></div>
-        </div>
-      </div>
-
-      <!-- Bottom Bar from Screenshot 2: Copyright -->
-      <div class="dz-footer-bottom">
-        <p class="dz-copyright-text">Copyright © 2026 <span class="dz-highlight-gold">Lives The World</span>. All rights
-          reserved.</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Floating WhatsApp Action Button -->
-  <a href="https://wa.me/918764044003?text=Hello%20Lives%20The%20World!%20I%20would%20like%20to%20inquire%20about%20a%20tour%20package." class="floating-whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" title="Chat on WhatsApp">
-    <i class="fa-brands fa-whatsapp"></i>
-    <span class="whatsapp-tooltip">Chat with us</span>
-  </a>
-
-  
   <!-- ==================== GALLERY LIGHTBOX MODAL ==================== -->
-  <div class="gallery-lightbox-modal" id="galleryLightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Photo Preview Lightbox">
+  <div class="gallery-lightbox-modal" id="galleryLightbox" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-label="Photo Preview Lightbox">
     <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
     <div class="lightbox-dialog">
       <button class="lightbox-close-btn" id="lightboxCloseBtn" aria-label="Close Lightbox" title="Close (Esc)">
@@ -477,10 +325,12 @@
       </button>
 
       <!-- Navigation Arrows -->
-      <button class="lightbox-nav-btn lightbox-prev-btn" id="lightboxPrevBtn" aria-label="Previous Image" title="Previous (Left Arrow)">
+      <button class="lightbox-nav-btn lightbox-prev-btn" id="lightboxPrevBtn" aria-label="Previous Image"
+        title="Previous (Left Arrow)">
         <i class="fa-solid fa-chevron-left"></i>
       </button>
-      <button class="lightbox-nav-btn lightbox-next-btn" id="lightboxNextBtn" aria-label="Next Image" title="Next (Right Arrow)">
+      <button class="lightbox-nav-btn lightbox-next-btn" id="lightboxNextBtn" aria-label="Next Image"
+        title="Next (Right Arrow)">
         <i class="fa-solid fa-chevron-right"></i>
       </button>
 
@@ -500,7 +350,7 @@
     </div>
   </div>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=4.2"></script>
 </body>
 
 </html>

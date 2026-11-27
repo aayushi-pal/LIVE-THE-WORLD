@@ -3,29 +3,6 @@
  * Header scroll state, Popular Destinations & Interactive Controls
  */
 
-// --- 0. CLEAN URLS: REMOVE .html EXTENSION FROM ADDRESS BAR ---
-(function cleanUrlExtension() {
-  try {
-    if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
-      var path = window.location.pathname;
-      var search = window.location.search || '';
-      var hash = window.location.hash || '';
-
-      if (path.endsWith('/index.html')) {
-        var clean = path.slice(0, -10) || '/';
-        window.history.replaceState(null, '', clean + search + hash);
-      } else if (path === '/index.html' || path === 'index.html') {
-        window.history.replaceState(null, '', '/' + search + hash);
-      } else if (path.endsWith('.html')) {
-        var clean = path.slice(0, -5);
-        window.history.replaceState(null, '', clean + search + hash);
-      }
-    }
-  } catch (err) {
-    // Graceful fallback for any strict security sandbox
-  }
-})();
-
 document.addEventListener('DOMContentLoaded', () => {
   const siteHeader = document.getElementById('siteHeader');
 
@@ -49,53 +26,8 @@ document.addEventListener('DOMContentLoaded', () => {
       link.classList.add('active');
     });
   });
-  // --- 4. MOBILE NAVIGATION DRAWER CONTROLLER ---
-  const mobileToggle = document.getElementById('mobileNavToggle');
-  const mobileClose = document.getElementById('mobileNavClose');
-  const mainNav = document.getElementById('mainNav');
-  const mobileBackdrop = document.getElementById('mobileNavBackdrop');
 
-  function openMobileNav() {
-    mainNav?.classList.add('mobile-open');
-    mobileToggle?.classList.add('is-active');
-    mobileToggle?.setAttribute('aria-expanded', 'true');
-    mobileBackdrop?.classList.add('show');
-    document.body.classList.add('nav-drawer-open');
-  }
-
-  function closeMobileNav() {
-    mainNav?.classList.remove('mobile-open');
-    mobileToggle?.classList.remove('is-active');
-    mobileToggle?.setAttribute('aria-expanded', 'false');
-    mobileBackdrop?.classList.remove('show');
-    document.body.classList.remove('nav-drawer-open');
-  }
-
-  mobileToggle?.addEventListener('click', (e) => {
-    e.stopPropagation();
-    if (mainNav?.classList.contains('mobile-open')) {
-      closeMobileNav();
-    } else {
-      openMobileNav();
-    }
-  });
-
-  mobileClose?.addEventListener('click', closeMobileNav);
-  mobileBackdrop?.addEventListener('click', closeMobileNav);
-
-  // Close when clicking any nav link
-  navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-      closeMobileNav();
-    });
-  });
-
-  // Close on Escape key
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      closeMobileNav();
-    }
-  });
+  // Note: Mobile drawer toggle is managed exclusively in components.js to prevent dual-trigger conflicts.
 
   // --- 6. ADVENTURE VIDEO PLAY / PAUSE CONTROLLER ---
   const video = document.getElementById('adventureHeroVideo');
@@ -316,39 +248,35 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // --- 9B. CONTACT FORM DIRECT WHATSAPP FORWARD ---
+  // --- 9B. CONTACT FORM DIRECT WHATSAPP FORWARD (+91 87640 44003) ---
+  window.sendContactWhatsApp = function (e) {
+    if (e && e.preventDefault) e.preventDefault();
+
+    const form = document.getElementById('contactForm') || document.querySelector('.contact-main-form');
+    const name = document.getElementById('contactName')?.value.trim() || '';
+    const email = document.getElementById('contactEmail')?.value.trim() || '';
+    const mobile = document.getElementById('contactMobile')?.value.trim() || '';
+    const message = form?.querySelector('textarea[name="message"]')?.value.trim() || '';
+
+    if (!name || !email || !mobile || !message) {
+      return false;
+    }
+
+    const waMessage = `*Contact Inquiry | Lives The World*\n• Name: ${name}\n• Phone: ${mobile}\n• Email: ${email}\n• Message:\n${message}`;
+    const waUrl = `https://wa.me/918764044003?text=${encodeURIComponent(waMessage)}`;
+
+    // Direct redirection to WhatsApp to ensure it never gets blocked by popup blockers
+    const win = window.open(waUrl, '_blank');
+    if (!win || win.closed || typeof win.closed === 'undefined') {
+      window.location.href = waUrl;
+    }
+
+    return false;
+  };
+
   const contactForm = document.querySelector('.contact-main-form');
   if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-
-      const name = document.getElementById('contactName')?.value.trim() || '';
-      const email = document.getElementById('contactEmail')?.value.trim() || '';
-      const mobile = document.getElementById('contactMobile')?.value.trim() || '';
-      const message = contactForm.querySelector('textarea[name="message"]')?.value.trim() || '';
-
-      const waMessage = `Hello Live The World Team!
-
-I have sent an inquiry from the website contact page. Please find my details below:
-
-PERSONAL DETAILS
-• Name: ${name}
-• Email: ${email}
-• Mobile: ${mobile}
-
-MESSAGE
-${message}
-
-Thank you.`;
-
-      const waUrl = `https://wa.me/918764044003?text=${encodeURIComponent(waMessage)}`;
-
-      // Reset form fields
-      contactForm.reset();
-
-      // Send directly on WhatsApp 8764044003
-      window.open(waUrl, '_blank');
-    });
+    contactForm.addEventListener('submit', window.sendContactWhatsApp);
   }
 
   // --- 10. TESTIMONIAL SHOWCASE CONTROLLER ---
@@ -459,6 +387,35 @@ Thank you.`;
     });
   });
 
+  // --- DYNAMIC TRAVEL DATE & BOOKING DATE CONTROLLER ---
+  function initDynamicDateInputs() {
+    const today = new Date();
+    const yyyy = today.getFullYear();
+    const mm = String(today.getMonth() + 1).padStart(2, '0');
+    const dd = String(today.getDate()).padStart(2, '0');
+    const todayStr = `${yyyy}-${mm}-${dd}`;
+
+    // 1. Dedicated handling for 4x4 Fleet trip search
+    const fleetWhen = document.getElementById('fleet-when');
+    if (fleetWhen) {
+      fleetWhen.min = todayStr;
+      if (!fleetWhen.value || fleetWhen.value < todayStr) {
+        fleetWhen.value = todayStr;
+      }
+    }
+
+    // 2. Global handling for all date inputs across booking and inquiry forms
+    const dateInputs = document.querySelectorAll('input[type="date"]');
+    dateInputs.forEach((inp) => {
+      inp.min = todayStr;
+      if (!inp.value || inp.value < todayStr) {
+        inp.value = todayStr;
+      }
+    });
+  }
+
+  initDynamicDateInputs();
+
   const tripSearchFleet = document.getElementById('trip-search-fleet');
   if (tripSearchFleet) {
     tripSearchFleet.addEventListener('submit', (e) => {
@@ -466,7 +423,15 @@ Thank you.`;
       const dest = document.getElementById('fleet-where')?.value || 'Parvati Valley';
       const when = document.getElementById('fleet-when')?.value || '';
       const travelers = document.getElementById('fleet-travelers')?.value || '2 travellers';
-      const msg = `Destination: ${dest}\nTravel Date: ${when}\nTravellers: ${travelers}`;
+
+      let formattedDate = when;
+      if (when && when.includes('-')) {
+        const parts = when.split('-');
+        if (parts.length === 3) {
+          formattedDate = `${parts[2]}-${parts[1]}-${parts[0]}`; // DD-MM-YYYY format
+        }
+      }
+      const msg = `Trip Planning Inquiry:\n• Destination: ${dest}\n• Travel Date: ${formattedDate}\n• Travellers: ${travelers}`;
 
       try {
         sessionStorage.setItem('tripSearchMsg', msg);
@@ -476,16 +441,19 @@ Thank you.`;
     });
   }
 
-  // Pre-fill contact form on contact.html if coming from Fleet or Trip Search
+  // Pre-fill contact form on contact.html if coming from Fleet, Tours, or Trip Search
   const contactMsgField = document.querySelector('textarea[name="message"]');
   if (contactMsgField) {
     const urlParams = new URLSearchParams(window.location.search);
     const vehicleParam = urlParams.get('vehicle');
     const driverParam = urlParams.get('driver');
+    const tourParam = urlParams.get('tour') || urlParams.get('pkg') || urlParams.get('package');
     let prepopulated = '';
 
     if (vehicleParam) {
-      prepopulated = `Vehicle Preference: ${vehicleParam}\nDriver Preference: ${driverParam || 'With driver'}\n`;
+      prepopulated = `Vehicle Inquiry: ${vehicleParam}\nDriver Preference: ${driverParam || 'With driver'}\n`;
+    } else if (tourParam) {
+      prepopulated = `Tour Package Inquiry: ${tourParam}\n`;
     } else {
       try {
         const storedMsg = sessionStorage.getItem('tripSearchMsg');
